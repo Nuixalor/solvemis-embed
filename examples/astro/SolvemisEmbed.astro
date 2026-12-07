@@ -1,0 +1,80 @@
+---
+/**
+ * Zero-JS Astro wrapper for embedding any Solvemis calculator.
+ *
+ * Example:
+ *   <SolvemisEmbed
+ *     tool="projector-distance"
+ *     locale="en-us"
+ *     title="Projector Throw Distance & Screen Size Calculator"
+ *     pageUrl="https://solvemis.com/en-us/projector-throw-distance-calculator/"
+ *   />
+ */
+interface Props {
+  tool: string;
+  locale?: string;
+  title: string;
+  pageUrl?: string;
+  height?: number;
+  maxWidth?: number;
+  showCredit?: boolean;
+}
+
+const DEFAULT_HEIGHTS: Record<string, number> = {
+  bmi: 580,
+  percentage: 720,
+  'compound-interest': 1200,
+  mortgage: 1200,
+  affordability: 1200,
+  'break-even': 1200,
+  'password-generator': 580,
+  'trip-cost': 1200,
+  'vet-dose': 1200,
+  fire: 1200,
+  loan: 1200,
+  qr: 920,
+  subnet: 1040,
+  timecard: 1200,
+  pace: 960,
+  onerm: 1200,
+  grade: 940,
+  heartrate: 1140,
+  'name-katakana': 760,
+  'name-hangul': 760,
+  'budget-503020': 1200,
+  'bills-account': 1200,
+  'graphing-calculator': 1200,
+  'net-salary-es': 1100,
+  'tv-distance': 1200,
+  'projector-distance': 1200,
+};
+
+const {
+  tool,
+  locale = tool === 'net-salary-es' ? 'es-es' : 'en-us',
+  title,
+  pageUrl = `https://solvemis.com/${locale}/`,
+  height = DEFAULT_HEIGHTS[tool] ?? 760,
+  maxWidth = 720,
+  showCredit = true,
+} = Astro.props;
+
+const src = `https://solvemis.com/${locale}/embed/${tool}/`;
+---
+
+<iframe
+  src={src}
+  title={`${title} · Solvemis`}
+  width="100%"
+  height={height}
+  style={`border:0;max-width:${maxWidth}px`}
+  loading="lazy"
+  allow="clipboard-write; web-share"
+></iframe>
+{
+  showCredit && (
+    <p>
+      {title}: <a href={pageUrl}>Solvemis</a>
+    </p>
+  )
+}

@@ -1,0 +1,48 @@
+{
+  "name": "solvemis-embed",
+  "version": "1.0.0",
+  "description": "Free, ad-free, zero-tracking embeddable web calculators from Solvemis (HTML iframe, Web Component, React, Astro & WordPress).",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs"
+    },
+    "./web-component": "./src/solvemis-embed.js",
+    "./catalog.json": "./catalog.json"
+  },
+  "scripts": {
+    "test": "node --test tests/embed.test.mjs"
+  },
+  "keywords": [
+    "calculators",
+    "embed",
+    "iframe",
+    "web-component",
+    "widget",
+    "mortgage-calculator",
+    "projector-calculator",
+    "tv-distance-calculator",
+    "subnet-calculator",
+    "graphing-calculator",
+    "vet-dosage-calculator",
+    "privacy",
+    "no-ads",
+    "solvemis"
+  ],
+  "homepage": "https://solvemis.com/en-us/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Nuixalor/solvemis-embed.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Nuixalor/solvemis-embed/issues"
+  },
+  "author": "Javier (Solvemis) <info@solvemis.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Solvemis Embed Builder — Free Ad-Free Calculators</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f8fafc;
+        --card: #ffffff;
+        --ink: #0f172a;
+        --muted: #475569;
+        --line: #e2e8f0;
+        --accent: #2563eb;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        line-height: 1.5;
+      }
+      main { max-width: 960px; margin: 0 auto; padding: 24px 16px 48px; }
+      h1 { margin: 0 0 6px; font-size: 1.75rem; }
+      .lead { margin: 0 0 24px; color: var(--muted); }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 20px;
+        margin-bottom: 20px;
+      }
+      .grid {
+        display: grid;
+        gap: 14px;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      }
+      label { display: block; font-size: 0.875rem; font-weight: 600; margin-bottom: 4px; }
+      select, input {
+        width: 100%;
+        padding: 8px 10px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        font: inherit;
+        background: #fff;
+      }
+      pre {
+        margin: 12px 0 0;
+        padding: 14px;
+        background: #0f172a;
+        color: #f8fafc;
+        border-radius: 8px;
+        overflow-x: auto;
+        font-size: 0.85rem;
+      }
+      .actions { display: flex; gap: 10px; align-items: center; margin-top: 12px; flex-wrap: wrap; }
+      button {
+        background: var(--accent);
+        color: #fff;
+        border: 0;
+        border-radius: 8px;
+        padding: 9px 16px;
+        font: inherit;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      button:hover { opacity: 0.92; }
+      .status { font-size: 0.875rem; color: var(--muted); }
+      iframe { display: block; width: 100%; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Solvemis Embed Builder</h1>
+      <p class="lead">
+        Pick any of the 26 free, ad-free, zero-tracking calculators from
+        <a href="https://solvemis.com/en-us/">Solvemis</a>, preview it live, and copy the HTML snippet.
+      </p>
+
+      <section class="card">
+        <div class="grid">
+          <div>
+            <label for="tool">Calculator</label>
+            <select id="tool"></select>
+          </div>
+          <div>
+            <label for="locale">Locale / Language</label>
+            <select id="locale"></select>
+          </div>
+          <div>
+            <label for="maxWidth">Max width (px)</label>
+            <input id="maxWidth" type="number" value="720" min="320" max="1200" step="20" />
+          </div>
+          <div>
+            <label for="height">Height (px)</label>
+            <input id="height" type="number" value="1200" min="400" max="2000" step="20" />
+          </div>
+        </div>
+
+        <pre><code id="snippet"></code></pre>
+        <div class="actions">
+          <button id="copyBtn" type="button">Copy HTML snippet</button>
+          <a id="openLink" href="https://solvemis.com/en-us/" target="_blank" rel="noopener">Open full calculator</a>
+          <span id="copyStatus" class="status" role="status"></span>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2 style="margin-top:0;font-size:1.1rem">Live Preview</h2>
+        <div id="preview"></div>
+      </section>
+    </main>
+
+    <script>
+      const TOOLS = [
+        { id: 'projector-distance', height: 1200, en: ['Projector Throw Distance & Screen Size Calculator', 'projector-throw-distance-calculator'], es: ['Calculadora de distancia y pantalla de proyector', 'calculadora-distancia-proyector'], locales: ['en-us', 'es-es'] },
+        { id: 'tv-distance', height: 1200, en: ['TV Size & Viewing Distance Calculator', 'tv-viewing-distance-calculator'], es: ['Calculadora de tamaño ideal de televisor', 'calculadora-distancia-televisor'], locales: ['en-us', 'es-es'] },
+        { id: 'mortgage', height: 1200, en: ['Mortgage Calculator', 'mortgage-calculator'], es: ['Calculadora de hipoteca', 'calculadora-hipoteca'] },
+        { id: 'affordability', height: 1200, en: ['How Much House Can I Afford?', 'how-much-house-can-i-afford'], es: ['¿Qué casa me puedo permitir?', 'que-casa-me-puedo-permitir'] },
+        { id: 'loan', height: 1200, en: ['Loan Calculator', 'loan-calculator'], es: ['Calculadora de préstamos', 'calculadora-prestamos'] },
+        { id: 'compound-interest', height: 1200, en: ['Compound Interest Calculator', 'compound-interest-calculator'], es: ['Calculadora de interés compuesto', 'calculadora-interes-compuesto'] },
+        { id: 'fire', height: 1200, en: ['FIRE Calculator', 'fire-calculator'], es: ['Calculadora de libertad financiera', 'calculadora-libertad-financiera'] },
+        { id: 'budget-503020', height: 1200, en: ['50/30/20 Budget Calculator', '50-30-20-budget-calculator'], es: ['Regla 50/30/20', 'regla-50-30-20'] },
+        { id: 'bills-account', height: 1200, en: ['Sinking Fund Calculator', 'sinking-fund-calculator'], es: ['Calculadora de gastos anuales', 'calculadora-gastos-anuales'] },
+        { id: 'net-salary-es', height: 1100, en: ['Spain Net Salary Calculator', 'salary-calculator-spain', 'en-es'], es: ['Calculadora de sueldo neto', 'sueldo-neto-espana'], locales: ['es-es', 'ca-es', 'eu-es', 'gl-es', 'en-es'] },
+        { id: 'vet-dose', height: 1200, en: ['Dog and Cat Dosage Calculator', 'dog-dosage-calculator'], es: ['Calculadora de dosis para perros, gatos y otros animales', 'calculadora-dosis-perros'] },
+        { id: 'bmi', height: 580, en: ['BMI Calculator', 'bmi-calculator'], es: ['Calculadora de IMC', 'calculadora-imc'] },
+        { id: 'pace', height: 960, en: ['Running Pace Calculator', 'running-pace-calculator'], es: ['Calculadora de ritmo de carrera', 'calculadora-ritmo-carrera'] },
+        { id: 'onerm', height: 1200, en: ['One Rep Max Calculator (1RM)', 'one-rep-max-calculator'], es: ['Calculadora de 1RM', 'calculadora-1rm'] },
+        { id: 'heartrate', height: 1140, en: ['Heart Rate Zone Calculator', 'heart-rate-zone-calculator'], es: ['Calculadora de zonas de frecuencia cardiaca', 'zonas-frecuencia-cardiaca'] },
+        { id: 'graphing-calculator', height: 1200, en: ['Graphing Calculator', 'graphing-calculator'], es: ['Calculadora gráfica online', 'calculadora-grafica'] },
+        { id: 'grade', height: 940, en: ['Final Grade Calculator', 'final-grade-calculator'], es: ['Calculadora de nota final', 'calculadora-nota-final'] },
+        { id: 'percentage', height: 720, en: ['Percentage Calculator', 'percentage-calculator'], es: ['Calculadora de porcentajes', 'calculadora-porcentajes'] },
+        { id: 'break-even', height: 1200, en: ['Break-Even Point Calculator', 'break-even-calculator'], es: ['Calculadora del punto de equilibrio', 'calculadora-punto-de-equilibrio'] },
+        { id: 'timecard', height: 1200, en: ['Time Card Calculator', 'time-card-calculator'], es: ['Calculadora de horas trabajadas', 'calculadora-horas-trabajadas'] },
+        { id: 'subnet', height: 1040, en: ['Subnet Calculator', 'subnet-calculator'], es: ['Calculadora de subredes IP', 'calculadora-subredes'] },
+        { id: 'qr', height: 920, en: ['QR Code Generator', 'qr-code-generator'], es: ['Generador de códigos QR', 'generador-codigo-qr'] },
+        { id: 'password-generator', height: 580, en: ['Password Generator', 'password-generator'], es: ['Generador de contraseñas', 'generador-de-contrasenas'] },
+        { id: 'trip-cost', height: 1200, en: ['Road Trip Cost Calculator', 'road-trip-cost-calculator'], es: ['Calcular el coste de un viaje en coche', 'calcular-coste-viaje-coche'] },
+        { id: 'name-katakana', height: 760, en: ['Your Name in Japanese', 'my-name-in-japanese'], es: ['Tu nombre en japonés', 'mi-nombre-en-japones'], locales: ['en-us', 'es-es', 'de-de', 'fr-fr', 'it-it', 'pt-br', 'en-gb', 'es-mx'] },
+        { id: 'name-hangul', height: 760, en: ['Your Name in Korean', 'my-name-in-korean'], es: ['Tu nombre en coreano', 'mi-nombre-en-coreano'], locales: ['en-us', 'es-es', 'de-de', 'fr-fr', 'it-it', 'pt-br', 'en-gb', 'es-mx'] }
+      ];
+
+      const COMMON_LOCALES = ['en-us', 'es-es', 'en-gb', 'es-mx', 'de-de', 'fr-fr', 'it-it', 'pt-br', 'nl-nl', 'ja-jp', 'ko-kr'];
+      const esc = (s) => s.replace(/[&"<>]/g, (c) => ({ '&': '&amp;', '"': '&quot;', '<': '&lt;', '>': '&gt;' }[c]));
+
+      const toolEl = document.getElementById('tool');
+      const localeEl = document.getElementById('locale');
+      const widthEl = document.getElementById('maxWidth');
+      const heightEl = document.getElementById('height');
+      const snippetEl = document.getElementById('snippet');
+      const previewEl = document.getElementById('preview');
+      const openLink = document.getElementById('openLink');
+      const copyStatus = document.getElementById('copyStatus');
+
+      for (const t of TOOLS) {
+        const opt = document.createElement('option');
+        opt.value = t.id;
+        opt.textContent = `${t.en[0]} (${t.id})`;
+        toolEl.appendChild(opt);
+      }
+
+      function populateLocales(tool) {
+        const prev = localeEl.value;
+        const list = tool.locales || COMMON_LOCALES;
+        localeEl.textContent = '';
+        for (const loc of list) {
+          const opt = document.createElement('option');
+          opt.value = loc;
+          opt.textContent = loc;
+          localeEl.appendChild(opt);
+        }
+        localeEl.value = list.includes(prev) ? prev : list[0];
+      }
+
+      function update(resetHeight = false) {
+        const tool = TOOLS.find((t) => t.id === toolEl.value) || TOOLS[0];
+        if (resetHeight) {
+          heightEl.value = String(tool.height);
+          populateLocales(tool);
+        }
+        const loc = localeEl.value;
+        const maxW = Math.max(320, Number(widthEl.value) || 720);
+        const h = Math.max(400, Number(heightEl.value) || tool.height);
+        const isEs = loc.startsWith('es-');
+        const title = isEs ? tool.es[0] : tool.en[0];
+        const pageUrl =
+          loc === 'es-es'
+            ? `https://solvemis.com/es-es/${tool.es[1]}/`
+            : loc === (tool.en[2] || 'en-us')
+              ? `https://solvemis.com/${loc}/${tool.en[1]}/`
+              : `https://solvemis.com/${loc}/`;
+        const embedUrl = `https://solvemis.com/${loc}/embed/${tool.id}/`;
+
+        const html =
+          `<iframe src="${esc(embedUrl)}" title="${esc(title)} · Solvemis" width="100%" height="${h}" style="border:0;max-width:${maxW}px" loading="lazy" allow="clipboard-write; web-share"></iframe>\n` +
+          `<p>${esc(title)}: <a href="${esc(pageUrl)}">Solvemis</a></p>`;
+
+        snippetEl.textContent = html;
+        openLink.href = pageUrl;
+
+        const iframe = document.createElement('iframe');
+        iframe.src = embedUrl;
+        iframe.title = `${title} · Solvemis`;
+        iframe.width = '100%';
+        iframe.height = String(h);
+        iframe.loading = 'lazy';
+        iframe.allow = 'clipboard-write; web-share';
+        iframe.style.maxWidth = `${maxW}px`;
+        previewEl.textContent = '';
+        previewEl.appendChild(iframe);
+        copyStatus.textContent = '';
+      }
+
+      toolEl.addEventListener('change', () => update(true));
+      localeEl.addEventListener('change', () => update(false));
+      widthEl.addEventListener('input', () => update(false));
+      heightEl.addEventListener('input', () => update(false));
+
+      document.getElementById('copyBtn').addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(snippetEl.textContent);
+          copyStatus.textContent = 'Copied to clipboard.';
+        } catch {
+          copyStatus.textContent = 'Copy manually from the box above.';
+        }
+      });
+
+      update(true);
+    </script>
+  </body>
+</html>

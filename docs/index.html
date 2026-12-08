@@ -467,7 +467,7 @@
       function formatSnippet({ tool, loc, maxW, h, title, embedUrl, pageUrl, withCredit }) {
         if (codeFormat === 'webcomponent') {
           return (
-            `<script type="module" src="https://nuixalor.github.io/solvemis-embed/solvemis-embed.js"></script>\n` +
+            `<script type="module" src="https://nuixalor.github.io/solvemis-embed/solvemis-embed.js"><\/script>\n` +
             `<solvemis-calculator tool="${tool.id}" locale="${loc}" max-width="${maxW}" height="${h}" title="${esc(title)}"></solvemis-calculator>`
           );
         }

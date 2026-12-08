@@ -67,10 +67,18 @@ test('HTML escaping prevents injection in custom titles', () => {
   assert.ok(html.includes(`· ${SITE_NAME}"`));
 });
 
-test('GitHub Pages docs/index.html covers all 26 tools and ships synced Web Component', () => {
+test('GitHub Pages docs/index.html covers all 26 tools, parses cleanly, and ships synced Web Component', () => {
   const root = path.resolve(new URL('..', import.meta.url).pathname.replace(/^\/([A-Z]:)/, '$1'));
   const html = fs.readFileSync(path.join(root, 'docs', 'index.html'), 'utf8');
   assert.ok(!html.includes('raw.githubusercontent.com'), 'Must serve module JS from Pages, not raw.githubusercontent.com');
+
+  const scriptOpen = html.match(/<script>/g) || [];
+  const scriptClose = html.match(/<\/script>/g) || [];
+  assert.equal(scriptOpen.length, 1, 'Expected exactly one inline <script> opening tag');
+  assert.equal(scriptClose.length, 1, 'Expected exactly one </script> closing tag (escape nested ones as <\\/script>)');
+  const scriptBody = html.slice(html.indexOf('<script>') + '<script>'.length, html.indexOf('</script>'));
+  assert.doesNotThrow(() => new Function(scriptBody), 'Inline builder script must parse cleanly');
+
   for (const tool of getTools()) {
     assert.ok(html.includes(`id: '${tool.id}'`), `Missing ${tool.id} in docs/index.html`);
   }

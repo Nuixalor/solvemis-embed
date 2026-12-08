@@ -2,7 +2,7 @@
 
 > Inserta **26 calculadoras web estáticas** (finanzas, cine en casa, salud y veterinaria, matemáticas, negocio, redes y utilidades) en cualquier blog, aula virtual, documentación o web — **gratis, sin anuncios, sin cookies, sin clave de API y sin rastreo**.
 
-[English](README.md) · [Español](README.es.md) · [Web principal (solvemis.com)](https://solvemis.com/es-es/) · [Generador interactivo (`examples/html/index.html`)](examples/html/index.html)
+[English](README.md) · [Español](README.es.md) · **[Generador interactivo en vivo](https://nuixalor.github.io/solvemis-embed/?lang=es)** · [solvemis.com](https://solvemis.com/es-es/)
 
 ---
 
@@ -135,7 +135,7 @@ https://solvemis.com/es-es/embed/{id}/
 
 ## Componentes y ejemplos listos para copiar
 
-- **Generador interactivo con vista previa en vivo:** [`examples/html/index.html`](examples/html/index.html)
+- **Generador interactivo en vivo (GitHub Pages):** https://nuixalor.github.io/solvemis-embed/?lang=es (admite enlaces preconfigurados como `?tool=projector-distance&locale=es-es`; código en [`docs/index.html`](docs/index.html))
 - **Bloques para WordPress (Gutenberg):** [`examples/wordpress/snippets.html`](examples/wordpress/snippets.html)
 - **Web Component sin dependencias (`<solvemis-calculator>`):** [`src/solvemis-embed.js`](src/solvemis-embed.js)
 - **Componente React / Next.js:** [`examples/react/SolvemisEmbed.tsx`](examples/react/SolvemisEmbed.tsx)

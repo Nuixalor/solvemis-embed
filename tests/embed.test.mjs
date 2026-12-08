@@ -67,6 +67,18 @@ test('HTML escaping prevents injection in custom titles', () => {
   assert.ok(html.includes(`· ${SITE_NAME}"`));
 });
 
+test('GitHub Pages docs/index.html covers all 26 tools and ships synced Web Component', () => {
+  const root = path.resolve(new URL('..', import.meta.url).pathname.replace(/^\/([A-Z]:)/, '$1'));
+  const html = fs.readFileSync(path.join(root, 'docs', 'index.html'), 'utf8');
+  assert.ok(!html.includes('raw.githubusercontent.com'), 'Must serve module JS from Pages, not raw.githubusercontent.com');
+  for (const tool of getTools()) {
+    assert.ok(html.includes(`id: '${tool.id}'`), `Missing ${tool.id} in docs/index.html`);
+  }
+  const srcWc = fs.readFileSync(path.join(root, 'src', 'solvemis-embed.js'), 'utf8');
+  const docsWc = fs.readFileSync(path.join(root, 'docs', 'solvemis-embed.js'), 'utf8');
+  assert.equal(docsWc, srcWc, 'docs/solvemis-embed.js must match src/solvemis-embed.js');
+});
+
 test('repository contains zero internal legacy brand strings', () => {
   const root = path.resolve(new URL('..', import.meta.url).pathname.replace(/^\/([A-Z]:)/, '$1'));
   const files = [];

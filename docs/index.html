@@ -1,0 +1,622 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Solvemis Embed Builder — Free Ad-Free Calculators</title>
+    <meta
+      name="description"
+      content="Configure, preview live, and copy free ad-free embed snippets for 26 Solvemis calculators in HTML, WordPress, React, Astro, or Web Components."
+    />
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f8fafc;
+        --card: #ffffff;
+        --ink: #0f172a;
+        --muted: #475569;
+        --line: #e2e8f0;
+        --accent: #2563eb;
+        --accent-soft: #eff6ff;
+        --code-bg: #0f172a;
+        --code-fg: #f8fafc;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        line-height: 1.5;
+      }
+      header {
+        background: var(--card);
+        border-bottom: 1px solid var(--line);
+      }
+      .topbar {
+        max-width: 980px;
+        margin: 0 auto;
+        padding: 14px 16px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-weight: 700;
+        font-size: 1.05rem;
+        color: var(--ink);
+        text-decoration: none;
+      }
+      .pill {
+        display: inline-block;
+        font-size: 0.75rem;
+        font-weight: 600;
+        padding: 2px 8px;
+        border-radius: 999px;
+        background: var(--accent-soft);
+        color: var(--accent);
+      }
+      .nav-right {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        flex-wrap: wrap;
+        font-size: 0.9rem;
+      }
+      .nav-right a {
+        color: var(--muted);
+        text-decoration: none;
+        font-weight: 500;
+      }
+      .nav-right a:hover { color: var(--accent); }
+      .lang-switch {
+        display: inline-flex;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        overflow: hidden;
+      }
+      .lang-switch button {
+        background: transparent;
+        color: var(--muted);
+        border: 0;
+        border-radius: 0;
+        padding: 4px 10px;
+        font-size: 0.8rem;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      .lang-switch button.active {
+        background: var(--accent);
+        color: #fff;
+      }
+      main { max-width: 980px; margin: 0 auto; padding: 24px 16px 56px; }
+      h1 { margin: 0 0 8px; font-size: 1.75rem; letter-spacing: -0.02em; }
+      .lead { margin: 0 0 22px; color: var(--muted); max-width: 72ch; }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 20px;
+        margin-bottom: 20px;
+      }
+      .grid {
+        display: grid;
+        gap: 14px;
+        grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      }
+      label { display: block; font-size: 0.85rem; font-weight: 600; margin-bottom: 4px; color: var(--ink); }
+      select, input[type='number'] {
+        width: 100%;
+        padding: 8px 10px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        font: inherit;
+        background: #fff;
+        color: var(--ink);
+      }
+      .check-row {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-top: 14px;
+        font-size: 0.88rem;
+        color: var(--muted);
+      }
+      .check-row input { width: auto; margin: 0; }
+      .tabs {
+        display: flex;
+        gap: 6px;
+        margin-top: 18px;
+        flex-wrap: wrap;
+      }
+      .tabs button {
+        background: var(--bg);
+        color: var(--muted);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 6px 12px;
+        font: inherit;
+        font-size: 0.84rem;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      .tabs button.active {
+        background: var(--ink);
+        color: #fff;
+        border-color: var(--ink);
+      }
+      pre {
+        margin: 10px 0 0;
+        padding: 14px;
+        background: var(--code-bg);
+        color: var(--code-fg);
+        border-radius: 8px;
+        overflow-x: auto;
+        font-size: 0.84rem;
+        line-height: 1.5;
+      }
+      .actions {
+        display: flex;
+        gap: 12px;
+        align-items: center;
+        margin-top: 14px;
+        flex-wrap: wrap;
+      }
+      .btn-primary {
+        background: var(--accent);
+        color: #fff;
+        border: 0;
+        border-radius: 8px;
+        padding: 9px 16px;
+        font: inherit;
+        font-size: 0.9rem;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      .btn-primary:hover { opacity: 0.92; }
+      .link-btn {
+        color: var(--accent);
+        font-weight: 600;
+        font-size: 0.9rem;
+        text-decoration: none;
+      }
+      .link-btn:hover { text-decoration: underline; }
+      .status { font-size: 0.86rem; color: #15803d; font-weight: 500; }
+      .preview-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 10px;
+        flex-wrap: wrap;
+        margin-bottom: 12px;
+      }
+      .preview-head h2 { margin: 0; font-size: 1.1rem; }
+      .preview-url { font-size: 0.8rem; color: var(--muted); word-break: break-all; }
+      iframe {
+        display: block;
+        width: 100%;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: #fff;
+      }
+      footer {
+        max-width: 980px;
+        margin: 0 auto;
+        padding: 0 16px 32px;
+        font-size: 0.85rem;
+        color: var(--muted);
+      }
+      footer a { color: var(--accent); text-decoration: none; }
+      footer a:hover { text-decoration: underline; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="topbar">
+        <a class="brand" href="https://solvemis.com/en-us/" id="brandLink">
+          <span>Solvemis Embed</span>
+          <span class="pill" id="badgeText">26 free calculators</span>
+        </a>
+        <div class="nav-right">
+          <a href="https://github.com/Nuixalor/solvemis-embed" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://solvemis.com/en-us/" id="siteLink" target="_blank" rel="noopener">solvemis.com</a>
+          <div class="lang-switch" role="group" aria-label="Interface language">
+            <button type="button" id="langEn" class="active">EN</button>
+            <button type="button" id="langEs">ES</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <h1 id="pageTitle">Solvemis Embed Builder</h1>
+      <p class="lead" id="pageLead"></p>
+
+      <section class="card">
+        <div class="grid">
+          <div>
+            <label for="tool" id="lblTool">Calculator</label>
+            <select id="tool"></select>
+          </div>
+          <div>
+            <label for="locale" id="lblLocale">Locale / Language</label>
+            <select id="locale"></select>
+          </div>
+          <div>
+            <label for="maxWidth" id="lblWidth">Max width (px)</label>
+            <input id="maxWidth" type="number" value="720" min="320" max="1200" step="20" />
+          </div>
+          <div>
+            <label for="height" id="lblHeight">Height (px)</label>
+            <input id="height" type="number" value="1200" min="400" max="2000" step="20" />
+          </div>
+        </div>
+
+        <label class="check-row">
+          <input id="includeCredit" type="checkbox" checked />
+          <span id="lblCredit">Include clean attribution link below the calculator</span>
+        </label>
+
+        <div class="tabs" role="tablist" aria-label="Code format">
+          <button type="button" data-format="html" class="active" role="tab" aria-selected="true">HTML / WordPress</button>
+          <button type="button" data-format="webcomponent" role="tab" aria-selected="false">Web Component</button>
+          <button type="button" data-format="react" role="tab" aria-selected="false">React / Next.js</button>
+          <button type="button" data-format="astro" role="tab" aria-selected="false">Astro</button>
+        </div>
+
+        <pre><code id="snippet"></code></pre>
+        <div class="actions">
+          <button id="copyBtn" class="btn-primary" type="button">Copy snippet</button>
+          <a id="openLink" class="link-btn" href="https://solvemis.com/en-us/" target="_blank" rel="noopener">Open full calculator</a>
+          <span id="copyStatus" class="status" role="status"></span>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="preview-head">
+          <h2 id="previewTitle">Live Preview</h2>
+          <span id="previewUrl" class="preview-url"></span>
+        </div>
+        <div id="preview"></div>
+      </section>
+    </main>
+
+    <footer>
+      <span id="footerNote"></span>
+    </footer>
+
+    <script>
+      const I18N = {
+        en: {
+          docTitle: 'Solvemis Embed Builder — Free Ad-Free Calculators',
+          badge: '26 free calculators',
+          title: 'Solvemis Embed Builder',
+          lead: 'Pick any of the 26 free, ad-free, zero-tracking calculators from Solvemis, test it live below, and copy the embed code for HTML, WordPress, React, Astro, or Web Components.',
+          lblTool: 'Calculator',
+          lblLocale: 'Locale / Language',
+          lblWidth: 'Max width (px)',
+          lblHeight: 'Height (px)',
+          lblCredit: 'Include clean attribution link below the calculator (recommended)',
+          copyBtn: 'Copy snippet',
+          copied: 'Copied to clipboard.',
+          copyFail: 'Copy manually from the code box above.',
+          openLink: 'Open full calculator ↗',
+          previewTitle: 'Live Preview',
+          footer: 'Embeds never load ads, cookies, or third-party trackers. MIT-licensed snippets on ',
+          cats: {
+            home: 'Home Theater & Room Setup',
+            finance: 'Finance',
+            health: 'Health, Fitness & Veterinary',
+            math: 'Math & Education',
+            business: 'Business & Work',
+            internet: 'Developer, Networking & Security',
+            travel: 'Travel',
+            conversion: 'Script Conversion',
+          },
+        },
+        es: {
+          docTitle: 'Generador de embeds de Solvemis — Calculadoras gratis sin anuncios',
+          badge: '26 calculadoras gratis',
+          title: 'Generador de embeds de Solvemis',
+          lead: 'Elige cualquiera de las 26 calculadoras gratuitas, sin anuncios y sin rastreo de Solvemis, pruébala en directo y copia el código listo para HTML, WordPress, React, Astro o Web Component.',
+          lblTool: 'Calculadora',
+          lblLocale: 'Idioma / País',
+          lblWidth: 'Ancho máximo (px)',
+          lblHeight: 'Alto (px)',
+          lblCredit: 'Incluir enlace limpio de atribución debajo de la calculadora (recomendado)',
+          copyBtn: 'Copiar código',
+          copied: 'Código copiado al portapapeles.',
+          copyFail: 'Copia el código manualmente desde el recuadro.',
+          openLink: 'Abrir calculadora completa ↗',
+          previewTitle: 'Vista previa en directo',
+          footer: 'Las calculadoras insertables nunca cargan anuncios, cookies ni rastreadores de terceros. Código bajo licencia MIT en ',
+          cats: {
+            home: 'Cine en casa y salón',
+            finance: 'Finanzas',
+            health: 'Salud, deporte y veterinaria',
+            math: 'Matemáticas y estudios',
+            business: 'Negocio y trabajo',
+            internet: 'Redes, desarrollo y seguridad',
+            travel: 'Viajes',
+            conversion: 'Escrituras',
+          },
+        },
+      };
+
+      const TOOLS = [
+        { id: 'projector-distance', cat: 'home', height: 1200, en: ['Projector Throw Distance & Screen Size Calculator', 'projector-throw-distance-calculator'], es: ['Calculadora de distancia y pantalla de proyector', 'calculadora-distancia-proyector'], locales: ['en-us', 'es-es'] },
+        { id: 'tv-distance', cat: 'home', height: 1200, en: ['TV Size & Viewing Distance Calculator', 'tv-viewing-distance-calculator'], es: ['Calculadora de tamaño ideal de televisor', 'calculadora-distancia-televisor'], locales: ['en-us', 'es-es'] },
+        { id: 'mortgage', cat: 'finance', height: 1200, en: ['Mortgage Calculator', 'mortgage-calculator'], es: ['Calculadora de hipoteca', 'calculadora-hipoteca'] },
+        { id: 'affordability', cat: 'finance', height: 1200, en: ['How Much House Can I Afford?', 'how-much-house-can-i-afford'], es: ['¿Qué casa me puedo permitir?', 'que-casa-me-puedo-permitir'] },
+        { id: 'loan', cat: 'finance', height: 1200, en: ['Loan Calculator', 'loan-calculator'], es: ['Calculadora de préstamos', 'calculadora-prestamos'] },
+        { id: 'compound-interest', cat: 'finance', height: 1200, en: ['Compound Interest Calculator', 'compound-interest-calculator'], es: ['Calculadora de interés compuesto', 'calculadora-interes-compuesto'] },
+        { id: 'fire', cat: 'finance', height: 1200, en: ['FIRE Calculator', 'fire-calculator'], es: ['Calculadora de libertad financiera', 'calculadora-libertad-financiera'] },
+        { id: 'budget-503020', cat: 'finance', height: 1200, en: ['50/30/20 Budget Calculator', '50-30-20-budget-calculator'], es: ['Regla 50/30/20', 'regla-50-30-20'] },
+        { id: 'bills-account', cat: 'finance', height: 1200, en: ['Sinking Fund Calculator', 'sinking-fund-calculator'], es: ['Calculadora de gastos anuales', 'calculadora-gastos-anuales'] },
+        { id: 'net-salary-es', cat: 'finance', height: 1100, en: ['Spain Net Salary Calculator', 'salary-calculator-spain', 'en-es'], es: ['Calculadora de sueldo neto (España)', 'sueldo-neto-espana'], locales: ['es-es', 'ca-es', 'eu-es', 'gl-es', 'en-es'] },
+        { id: 'vet-dose', cat: 'health', height: 1200, en: ['Dog and Cat Dosage Calculator', 'dog-dosage-calculator'], es: ['Calculadora de dosis para perros, gatos y otros animales', 'calculadora-dosis-perros'] },
+        { id: 'bmi', cat: 'health', height: 580, en: ['BMI Calculator', 'bmi-calculator'], es: ['Calculadora de IMC', 'calculadora-imc'] },
+        { id: 'pace', cat: 'health', height: 960, en: ['Running Pace Calculator', 'running-pace-calculator'], es: ['Calculadora de ritmo de carrera', 'calculadora-ritmo-carrera'] },
+        { id: 'onerm', cat: 'health', height: 1200, en: ['One Rep Max Calculator (1RM)', 'one-rep-max-calculator'], es: ['Calculadora de 1RM', 'calculadora-1rm'] },
+        { id: 'heartrate', cat: 'health', height: 1140, en: ['Heart Rate Zone Calculator', 'heart-rate-zone-calculator'], es: ['Calculadora de zonas de frecuencia cardiaca', 'zonas-frecuencia-cardiaca'] },
+        { id: 'graphing-calculator', cat: 'math', height: 1200, en: ['Graphing Calculator', 'graphing-calculator'], es: ['Calculadora gráfica online', 'calculadora-grafica'] },
+        { id: 'grade', cat: 'math', height: 940, en: ['Final Grade Calculator', 'final-grade-calculator'], es: ['Calculadora de nota final', 'calculadora-nota-final'] },
+        { id: 'percentage', cat: 'math', height: 720, en: ['Percentage Calculator', 'percentage-calculator'], es: ['Calculadora de porcentajes', 'calculadora-porcentajes'] },
+        { id: 'break-even', cat: 'business', height: 1200, en: ['Break-Even Point Calculator', 'break-even-calculator'], es: ['Calculadora del punto de equilibrio', 'calculadora-punto-de-equilibrio'] },
+        { id: 'timecard', cat: 'business', height: 1200, en: ['Time Card Calculator', 'time-card-calculator'], es: ['Calculadora de horas trabajadas', 'calculadora-horas-trabajadas'] },
+        { id: 'subnet', cat: 'internet', height: 1040, en: ['Subnet Calculator', 'subnet-calculator'], es: ['Calculadora de subredes IP', 'calculadora-subredes'] },
+        { id: 'qr', cat: 'internet', height: 920, en: ['QR Code Generator', 'qr-code-generator'], es: ['Generador de códigos QR', 'generador-codigo-qr'] },
+        { id: 'password-generator', cat: 'internet', height: 580, en: ['Password Generator', 'password-generator'], es: ['Generador de contraseñas', 'generador-de-contrasenas'] },
+        { id: 'trip-cost', cat: 'travel', height: 1200, en: ['Road Trip Cost Calculator', 'road-trip-cost-calculator'], es: ['Calcular el coste de un viaje en coche', 'calcular-coste-viaje-coche'] },
+        { id: 'name-katakana', cat: 'conversion', height: 760, en: ['Your Name in Japanese', 'my-name-in-japanese'], es: ['Tu nombre en japonés', 'mi-nombre-en-japones'], locales: ['en-us', 'es-es', 'de-de', 'fr-fr', 'it-it', 'pt-br', 'en-gb', 'es-mx'] },
+        { id: 'name-hangul', cat: 'conversion', height: 760, en: ['Your Name in Korean', 'my-name-in-korean'], es: ['Tu nombre en coreano', 'mi-nombre-en-coreano'], locales: ['en-us', 'es-es', 'de-de', 'fr-fr', 'it-it', 'pt-br', 'en-gb', 'es-mx'] },
+      ];
+
+      const COMMON_LOCALES = ['en-us', 'es-es', 'en-gb', 'es-mx', 'de-de', 'fr-fr', 'it-it', 'pt-br', 'nl-nl', 'ja-jp', 'ko-kr'];
+      const esc = (s) => s.replace(/[&"<>]/g, (c) => ({ '&': '&amp;', '"': '&quot;', '<': '&lt;', '>': '&gt;' }[c]));
+
+      const params = new URLSearchParams(window.location.search);
+      const paramTool = params.get('tool');
+      const paramLocale = (params.get('locale') || '').toLowerCase();
+      const paramLang = (params.get('lang') || '').toLowerCase();
+      let uiLang = paramLang === 'es' || paramLocale.startsWith('es-') ? 'es' : 'en';
+      let codeFormat = 'html';
+
+      const toolEl = document.getElementById('tool');
+      const localeEl = document.getElementById('locale');
+      const widthEl = document.getElementById('maxWidth');
+      const heightEl = document.getElementById('height');
+      const creditEl = document.getElementById('includeCredit');
+      const snippetEl = document.getElementById('snippet');
+      const previewEl = document.getElementById('preview');
+      const previewUrlEl = document.getElementById('previewUrl');
+      const openLink = document.getElementById('openLink');
+      const copyStatus = document.getElementById('copyStatus');
+      const langEnBtn = document.getElementById('langEn');
+      const langEsBtn = document.getElementById('langEs');
+      const tabBtns = Array.from(document.querySelectorAll('.tabs button'));
+
+      function populateTools(keepValue) {
+        const selected = keepValue || toolEl.value || (TOOLS.some((t) => t.id === paramTool) ? paramTool : TOOLS[0].id);
+        const t = I18N[uiLang];
+        toolEl.textContent = '';
+        const order = ['home', 'finance', 'health', 'math', 'business', 'internet', 'travel', 'conversion'];
+        for (const cat of order) {
+          const group = document.createElement('optgroup');
+          group.label = t.cats[cat];
+          for (const item of TOOLS.filter((x) => x.cat === cat)) {
+            const opt = document.createElement('option');
+            opt.value = item.id;
+            opt.textContent = uiLang === 'es' ? item.es[0] : item.en[0];
+            group.appendChild(opt);
+          }
+          toolEl.appendChild(group);
+        }
+        toolEl.value = selected;
+      }
+
+      function populateLocales(tool, preferred) {
+        const list = tool.locales || COMMON_LOCALES;
+        const target = preferred || localeEl.value || (uiLang === 'es' && list.includes('es-es') ? 'es-es' : list[0]);
+        localeEl.textContent = '';
+        for (const loc of list) {
+          const opt = document.createElement('option');
+          opt.value = loc;
+          opt.textContent = loc;
+          localeEl.appendChild(opt);
+        }
+        localeEl.value = list.includes(target) ? target : list[0];
+      }
+
+      function applyUiLanguage() {
+        const t = I18N[uiLang];
+        document.documentElement.lang = uiLang;
+        document.title = t.docTitle;
+        document.getElementById('badgeText').textContent = t.badge;
+        document.getElementById('pageTitle').textContent = t.title;
+        document.getElementById('pageLead').textContent = t.lead;
+        document.getElementById('lblTool').textContent = t.lblTool;
+        document.getElementById('lblLocale').textContent = t.lblLocale;
+        document.getElementById('lblWidth').textContent = t.lblWidth;
+        document.getElementById('lblHeight').textContent = t.lblHeight;
+        document.getElementById('lblCredit').textContent = t.lblCredit;
+        document.getElementById('copyBtn').textContent = t.copyBtn;
+        document.getElementById('openLink').textContent = t.openLink;
+        document.getElementById('previewTitle').textContent = t.previewTitle;
+        const siteHome = uiLang === 'es' ? 'https://solvemis.com/es-es/' : 'https://solvemis.com/en-us/';
+        document.getElementById('brandLink').href = siteHome;
+        document.getElementById('siteLink').href = siteHome;
+        const footerEl = document.getElementById('footerNote');
+        footerEl.textContent = t.footer;
+        const repoLink = document.createElement('a');
+        repoLink.href = 'https://github.com/Nuixalor/solvemis-embed';
+        repoLink.target = '_blank';
+        repoLink.rel = 'noopener';
+        repoLink.textContent = 'Nuixalor/solvemis-embed';
+        footerEl.appendChild(repoLink);
+        footerEl.appendChild(document.createTextNode('.'));
+        langEnBtn.classList.toggle('active', uiLang === 'en');
+        langEsBtn.classList.toggle('active', uiLang === 'es');
+      }
+
+      function formatSnippet({ tool, loc, maxW, h, title, embedUrl, pageUrl, withCredit }) {
+        if (codeFormat === 'webcomponent') {
+          return (
+            `<script type="module" src="https://nuixalor.github.io/solvemis-embed/solvemis-embed.js"></script>\n` +
+            `<solvemis-calculator tool="${tool.id}" locale="${loc}" max-width="${maxW}" height="${h}" title="${esc(title)}"></solvemis-calculator>`
+          );
+        }
+        if (codeFormat === 'react') {
+          return (
+            `<SolvemisEmbed\n` +
+            `  tool="${tool.id}"\n` +
+            `  locale="${loc}"\n` +
+            `  title="${esc(title)}"\n` +
+            `  pageUrl="${pageUrl}"\n` +
+            `  maxWidth={${maxW}}\n` +
+            `  height={${h}}\n` +
+            `  showCredit={${withCredit}}\n` +
+            `/>`
+          );
+        }
+        if (codeFormat === 'astro') {
+          return (
+            `<SolvemisEmbed\n` +
+            `  tool="${tool.id}"\n` +
+            `  locale="${loc}"\n` +
+            `  title="${esc(title)}"\n` +
+            `  pageUrl="${pageUrl}"\n` +
+            `  maxWidth={${maxW}}\n` +
+            `  height={${h}}\n` +
+            `  showCredit={${withCredit}}\n` +
+            `/>`
+          );
+        }
+        const iframe =
+          `<iframe src="${esc(embedUrl)}" title="${esc(title)} · Solvemis" width="100%" height="${h}" ` +
+          `style="border:0;max-width:${maxW}px" loading="lazy" allow="clipboard-write; web-share"></iframe>`;
+        return withCredit
+          ? `${iframe}\n<p>${esc(title)}: <a href="${esc(pageUrl)}">Solvemis</a></p>`
+          : iframe;
+      }
+
+      let lastRenderedSrc = '';
+
+      function update({ resetHeight = false, preferredLocale = null, updateHistory = true } = {}) {
+        const tool = TOOLS.find((t) => t.id === toolEl.value) || TOOLS[0];
+        if (resetHeight) {
+          heightEl.value = String(tool.height);
+          populateLocales(tool, preferredLocale);
+        }
+        const loc = localeEl.value;
+        const maxW = Math.max(320, Number(widthEl.value) || 720);
+        const h = Math.max(400, Number(heightEl.value) || tool.height);
+        const isEs = loc.startsWith('es-');
+        const title = isEs ? tool.es[0] : tool.en[0];
+        const pageUrl =
+          loc === 'es-es'
+            ? `https://solvemis.com/es-es/${tool.es[1]}/`
+            : loc === (tool.en[2] || 'en-us')
+              ? `https://solvemis.com/${loc}/${tool.en[1]}/`
+              : `https://solvemis.com/${loc}/`;
+        const embedUrl = `https://solvemis.com/${loc}/embed/${tool.id}/`;
+
+        snippetEl.textContent = formatSnippet({
+          tool,
+          loc,
+          maxW,
+          h,
+          title,
+          embedUrl,
+          pageUrl,
+          withCredit: creditEl.checked,
+        });
+        openLink.href = pageUrl;
+        previewUrlEl.textContent = embedUrl;
+        copyStatus.textContent = '';
+
+        const existingIframe = previewEl.querySelector('iframe');
+        if (existingIframe && lastRenderedSrc === embedUrl) {
+          existingIframe.height = String(h);
+          existingIframe.style.maxWidth = `${maxW}px`;
+        } else {
+          const iframe = document.createElement('iframe');
+          iframe.src = embedUrl;
+          iframe.title = `${title} · Solvemis`;
+          iframe.width = '100%';
+          iframe.height = String(h);
+          iframe.loading = 'lazy';
+          iframe.allow = 'clipboard-write; web-share';
+          iframe.style.maxWidth = `${maxW}px`;
+          previewEl.textContent = '';
+          previewEl.appendChild(iframe);
+          lastRenderedSrc = embedUrl;
+        }
+
+        if (updateHistory && window.history && window.history.replaceState) {
+          const next = new URLSearchParams();
+          next.set('tool', tool.id);
+          next.set('locale', loc);
+          if (uiLang === 'es' && !loc.startsWith('es-')) next.set('lang', 'es');
+          window.history.replaceState(null, '', `?${next.toString()}`);
+        }
+      }
+
+      toolEl.addEventListener('change', () => update({ resetHeight: true }));
+      localeEl.addEventListener('change', () => update());
+      widthEl.addEventListener('input', () => update({ updateHistory: false }));
+      heightEl.addEventListener('input', () => update({ updateHistory: false }));
+      creditEl.addEventListener('change', () => update({ updateHistory: false }));
+
+      for (const btn of tabBtns) {
+        btn.addEventListener('click', () => {
+          codeFormat = btn.dataset.format;
+          for (const b of tabBtns) {
+            const active = b === btn;
+            b.classList.toggle('active', active);
+            b.setAttribute('aria-selected', String(active));
+          }
+          update({ updateHistory: false });
+        });
+      }
+
+      function switchLang(nextLang) {
+        uiLang = nextLang;
+        const currentTool = toolEl.value;
+        applyUiLanguage();
+        populateTools(currentTool);
+        const tool = TOOLS.find((t) => t.id === toolEl.value) || TOOLS[0];
+        const list = tool.locales || COMMON_LOCALES;
+        const targetLoc = nextLang === 'es' && list.includes('es-es') ? 'es-es' : list.includes('en-us') ? 'en-us' : list[0];
+        populateLocales(tool, targetLoc);
+        update();
+      }
+
+      langEnBtn.addEventListener('click', () => switchLang('en'));
+      langEsBtn.addEventListener('click', () => switchLang('es'));
+
+      document.getElementById('copyBtn').addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(snippetEl.textContent);
+          copyStatus.textContent = I18N[uiLang].copied;
+        } catch {
+          copyStatus.textContent = I18N[uiLang].copyFail;
+        }
+      });
+
+      if (params.get('width')) widthEl.value = params.get('width');
+      applyUiLanguage();
+      populateTools();
+      update({ resetHeight: true, preferredLocale: paramLocale || null, updateHistory: false });
+      if (params.get('height')) {
+        heightEl.value = params.get('height');
+        update({ updateHistory: false });
+      }
+    </script>
+  </body>
+</html>

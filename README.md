@@ -2,7 +2,7 @@
 
 > Embed **26 fast, static web calculators** (finance, home theater, health & veterinary, math, business, networking & utilities) in any blog, course, docs site, or app — **free, no ads, no cookies, no API key, and zero tracking**.
 
-[English](README.md) · [Español](README.es.md) · [Live site (solvemis.com)](https://solvemis.com/en-us/) · [Interactive Embed Builder (`examples/html/index.html`)](examples/html/index.html)
+[English](README.md) · [Español](README.es.md) · **[Live Embed Builder](https://nuixalor.github.io/solvemis-embed/)** · [solvemis.com](https://solvemis.com/en-us/)
 
 ---
 
@@ -113,7 +113,7 @@ https://solvemis.com/{locale}/embed/{tool-id}/
 
 This repository includes zero-dependency copy-paste files for common stacks:
 
-- **Interactive HTML configurator:** [`examples/html/index.html`](examples/html/index.html)
+- **Live interactive Embed Builder (GitHub Pages):** https://nuixalor.github.io/solvemis-embed/ (supports `?tool=projector-distance&locale=en-us` presets; source in [`docs/index.html`](docs/index.html))
 - **WordPress Custom HTML snippets:** [`examples/wordpress/snippets.html`](examples/wordpress/snippets.html)
 - **React / Next.js component:** [`examples/react/SolvemisEmbed.tsx`](examples/react/SolvemisEmbed.tsx)
 - **Astro component (zero client JS):** [`examples/astro/SolvemisEmbed.astro`](examples/astro/SolvemisEmbed.astro)

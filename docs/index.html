@@ -6,7 +6,7 @@
     <title>Solvemis Embed Builder — Free Ad-Free Calculators</title>
     <meta
       name="description"
-      content="Configure, preview live, and copy free ad-free embed snippets for 26 Solvemis calculators in HTML, WordPress, React, Astro, or Web Components."
+      content="Configure, preview live, and copy free ad-free embed snippets for 27 Solvemis calculators in HTML, WordPress, React, Astro, or Web Components."
     />
     <style>
       :root {
@@ -220,7 +220,7 @@
       <div class="topbar">
         <a class="brand" href="https://solvemis.com/en-us/" id="brandLink">
           <span>Solvemis Embed</span>
-          <span class="pill" id="badgeText">26 free calculators</span>
+          <span class="pill" id="badgeText">27 free calculators</span>
         </a>
         <div class="nav-right">
           <a href="https://github.com/Nuixalor/solvemis-embed" target="_blank" rel="noopener">GitHub</a>
@@ -294,9 +294,9 @@
       const I18N = {
         en: {
           docTitle: 'Solvemis Embed Builder — Free Ad-Free Calculators',
-          badge: '26 free calculators',
+          badge: '27 free calculators',
           title: 'Solvemis Embed Builder',
-          lead: 'Pick any of the 26 free, ad-free, zero-tracking calculators from Solvemis, test it live below, and copy the embed code for HTML, WordPress, React, Astro, or Web Components.',
+          lead: 'Pick any of the 27 free, ad-free, zero-tracking calculators from Solvemis, test it live below, and copy the embed code for HTML, WordPress, React, Astro, or Web Components.',
           lblTool: 'Calculator',
           lblLocale: 'Locale / Language',
           lblWidth: 'Max width (px)',
@@ -321,9 +321,9 @@
         },
         es: {
           docTitle: 'Generador de embeds de Solvemis — Calculadoras gratis sin anuncios',
-          badge: '26 calculadoras gratis',
+          badge: '27 calculadoras gratis',
           title: 'Generador de embeds de Solvemis',
-          lead: 'Elige cualquiera de las 26 calculadoras gratuitas, sin anuncios y sin rastreo de Solvemis, pruébala en directo y copia el código listo para HTML, WordPress, React, Astro o Web Component.',
+          lead: 'Elige cualquiera de las 27 calculadoras gratuitas, sin anuncios y sin rastreo de Solvemis, pruébala en directo y copia el código listo para HTML, WordPress, React, Astro o Web Component.',
           lblTool: 'Calculadora',
           lblLocale: 'Idioma / País',
           lblWidth: 'Ancho máximo (px)',
@@ -348,34 +348,37 @@
         },
       };
 
+      // BEGIN_TOOLS (auto-synced from Solvemis)
       const TOOLS = [
-        { id: 'projector-distance', cat: 'home', height: 1200, en: ['Projector Throw Distance & Screen Size Calculator', 'projector-throw-distance-calculator'], es: ['Calculadora de distancia y pantalla de proyector', 'calculadora-distancia-proyector'], locales: ['en-us', 'es-es'] },
         { id: 'tv-distance', cat: 'home', height: 1200, en: ['TV Size & Viewing Distance Calculator', 'tv-viewing-distance-calculator'], es: ['Calculadora de tamaño ideal de televisor', 'calculadora-distancia-televisor'], locales: ['en-us', 'es-es'] },
+        { id: 'projector-distance', cat: 'home', height: 1200, en: ['Projector Throw Distance & Screen Size Calculator', 'projector-throw-distance-calculator'], es: ['Calculadora de distancia y pantalla de proyector', 'calculadora-distancia-proyector'], locales: ['en-us', 'es-es'] },
         { id: 'mortgage', cat: 'finance', height: 1200, en: ['Mortgage Calculator', 'mortgage-calculator'], es: ['Calculadora de hipoteca', 'calculadora-hipoteca'] },
-        { id: 'affordability', cat: 'finance', height: 1200, en: ['How Much House Can I Afford?', 'how-much-house-can-i-afford'], es: ['¿Qué casa me puedo permitir?', 'que-casa-me-puedo-permitir'] },
+        { id: 'net-salary-es', cat: 'finance', height: 1100, en: ['Salary Calculator Spain', 'salary-calculator-spain', 'en-es'], es: ['Calculadora de sueldo neto', 'sueldo-neto-espana'], locales: ['es-es', 'ca-es', 'eu-es', 'gl-es', 'en-es'] },
         { id: 'loan', cat: 'finance', height: 1200, en: ['Loan Calculator', 'loan-calculator'], es: ['Calculadora de préstamos', 'calculadora-prestamos'] },
         { id: 'compound-interest', cat: 'finance', height: 1200, en: ['Compound Interest Calculator', 'compound-interest-calculator'], es: ['Calculadora de interés compuesto', 'calculadora-interes-compuesto'] },
         { id: 'fire', cat: 'finance', height: 1200, en: ['FIRE Calculator', 'fire-calculator'], es: ['Calculadora de libertad financiera', 'calculadora-libertad-financiera'] },
+        { id: 'affordability', cat: 'finance', height: 1200, en: ['How Much House Can I Afford?', 'how-much-house-can-i-afford'], es: ['¿Qué casa me puedo permitir?', 'que-casa-me-puedo-permitir'] },
         { id: 'budget-503020', cat: 'finance', height: 1200, en: ['50/30/20 Budget Calculator', '50-30-20-budget-calculator'], es: ['Regla 50/30/20', 'regla-50-30-20'] },
         { id: 'bills-account', cat: 'finance', height: 1200, en: ['Sinking Fund Calculator', 'sinking-fund-calculator'], es: ['Calculadora de gastos anuales', 'calculadora-gastos-anuales'] },
-        { id: 'net-salary-es', cat: 'finance', height: 1100, en: ['Spain Net Salary Calculator', 'salary-calculator-spain', 'en-es'], es: ['Calculadora de sueldo neto (España)', 'sueldo-neto-espana'], locales: ['es-es', 'ca-es', 'eu-es', 'gl-es', 'en-es'] },
-        { id: 'vet-dose', cat: 'health', height: 1200, en: ['Dog and Cat Dosage Calculator', 'dog-dosage-calculator'], es: ['Calculadora de dosis para perros, gatos y otros animales', 'calculadora-dosis-perros'] },
         { id: 'bmi', cat: 'health', height: 580, en: ['BMI Calculator', 'bmi-calculator'], es: ['Calculadora de IMC', 'calculadora-imc'] },
         { id: 'pace', cat: 'health', height: 960, en: ['Running Pace Calculator', 'running-pace-calculator'], es: ['Calculadora de ritmo de carrera', 'calculadora-ritmo-carrera'] },
-        { id: 'onerm', cat: 'health', height: 1200, en: ['One Rep Max Calculator (1RM)', 'one-rep-max-calculator'], es: ['Calculadora de 1RM', 'calculadora-1rm'] },
+        { id: 'onerm', cat: 'health', height: 1200, en: ['One Rep Max Calculator (1RM)', 'one-rep-max-calculator'], es: ['Calculadora de 1RM (peso máximo en una repetición)', 'calculadora-1rm'] },
         { id: 'heartrate', cat: 'health', height: 1140, en: ['Heart Rate Zone Calculator', 'heart-rate-zone-calculator'], es: ['Calculadora de zonas de frecuencia cardiaca', 'zonas-frecuencia-cardiaca'] },
+        { id: 'vet-dose', cat: 'health', height: 1200, en: ['Dog and Cat Dosage Calculator', 'dog-dosage-calculator'], es: ['Calculadora de dosis para perros, gatos y otros animales', 'calculadora-dosis-perros'] },
+        { id: 'pet-calories', cat: 'health', height: 1200, en: ['Dog and Cat Calorie & Food Calculator', 'dog-cat-calorie-calculator'], es: ['Calculadora de calorías y pienso para perros y gatos', 'calculadora-pienso-perros-gatos'], locales: ['en-us', 'es-es'] },
+        { id: 'percentage', cat: 'math', height: 720, en: ['Percentage Calculator', 'percentage-calculator'], es: ['Calculadora de porcentajes', 'calculadora-porcentajes'] },
         { id: 'graphing-calculator', cat: 'math', height: 1200, en: ['Graphing Calculator', 'graphing-calculator'], es: ['Calculadora gráfica online', 'calculadora-grafica'] },
         { id: 'grade', cat: 'math', height: 940, en: ['Final Grade Calculator', 'final-grade-calculator'], es: ['Calculadora de nota final', 'calculadora-nota-final'] },
-        { id: 'percentage', cat: 'math', height: 720, en: ['Percentage Calculator', 'percentage-calculator'], es: ['Calculadora de porcentajes', 'calculadora-porcentajes'] },
-        { id: 'break-even', cat: 'business', height: 1200, en: ['Break-Even Point Calculator', 'break-even-calculator'], es: ['Calculadora del punto de equilibrio', 'calculadora-punto-de-equilibrio'] },
         { id: 'timecard', cat: 'business', height: 1200, en: ['Time Card Calculator', 'time-card-calculator'], es: ['Calculadora de horas trabajadas', 'calculadora-horas-trabajadas'] },
-        { id: 'subnet', cat: 'internet', height: 1040, en: ['Subnet Calculator', 'subnet-calculator'], es: ['Calculadora de subredes IP', 'calculadora-subredes'] },
+        { id: 'break-even', cat: 'business', height: 1200, en: ['Break-Even Point Calculator', 'break-even-calculator'], es: ['Calculadora del punto de equilibrio', 'calculadora-punto-de-equilibrio'] },
         { id: 'qr', cat: 'internet', height: 920, en: ['QR Code Generator', 'qr-code-generator'], es: ['Generador de códigos QR', 'generador-codigo-qr'] },
         { id: 'password-generator', cat: 'internet', height: 580, en: ['Password Generator', 'password-generator'], es: ['Generador de contraseñas', 'generador-de-contrasenas'] },
+        { id: 'subnet', cat: 'internet', height: 1040, en: ['Subnet Calculator', 'subnet-calculator'], es: ['Calculadora de subredes IP', 'calculadora-subredes'] },
         { id: 'trip-cost', cat: 'travel', height: 1200, en: ['Road Trip Cost Calculator', 'road-trip-cost-calculator'], es: ['Calcular el coste de un viaje en coche', 'calcular-coste-viaje-coche'] },
-        { id: 'name-katakana', cat: 'conversion', height: 760, en: ['Your Name in Japanese', 'my-name-in-japanese'], es: ['Tu nombre en japonés', 'mi-nombre-en-japones'], locales: ['en-us', 'es-es', 'de-de', 'fr-fr', 'it-it', 'pt-br', 'en-gb', 'es-mx'] },
-        { id: 'name-hangul', cat: 'conversion', height: 760, en: ['Your Name in Korean', 'my-name-in-korean'], es: ['Tu nombre en coreano', 'mi-nombre-en-coreano'], locales: ['en-us', 'es-es', 'de-de', 'fr-fr', 'it-it', 'pt-br', 'en-gb', 'es-mx'] },
+        { id: 'name-katakana', cat: 'conversion', height: 760, en: ['Your Name in Japanese', 'my-name-in-japanese'], es: ['Tu nombre en japonés', 'mi-nombre-en-japones'], locales: ['en-us', 'es-es', 'ca-es', 'eu-es', 'gl-es', 'en-es', 'es-us', 'es-mx', 'en-gb', 'en-au', 'en-ca'] },
+        { id: 'name-hangul', cat: 'conversion', height: 760, en: ['Your Name in Korean', 'my-name-in-korean'], es: ['Tu nombre en coreano', 'mi-nombre-en-coreano'], locales: ['en-us', 'es-es', 'ca-es', 'eu-es', 'gl-es', 'en-es', 'es-us', 'es-mx', 'en-gb', 'en-au', 'en-ca'] },
       ];
+      // END_TOOLS
 
       const COMMON_LOCALES = ['en-us', 'es-es', 'en-gb', 'es-mx', 'de-de', 'fr-fr', 'it-it', 'pt-br', 'nl-nl', 'ja-jp', 'ko-kr'];
       const esc = (s) => s.replace(/[&"<>]/g, (c) => ({ '&': '&amp;', '"': '&quot;', '<': '&lt;', '>': '&gt;' }[c]));

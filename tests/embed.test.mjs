@@ -13,9 +13,13 @@ import {
   buildEmbedHtml,
 } from '../src/index.mjs';
 
-test('catalog exposes all 26 embeddable calculators with valid metadata', () => {
+const ROOT = path.resolve(new URL('..', import.meta.url).pathname.replace(/^\/([A-Z]:)/, '$1'));
+const CATALOG = JSON.parse(fs.readFileSync(path.join(ROOT, 'catalog.json'), 'utf8'));
+
+test('catalog exposes all embeddable calculators with valid metadata', () => {
   const tools = getTools();
-  assert.equal(tools.length, 26);
+  assert.equal(tools.length, CATALOG.embeddableCount);
+  assert.ok(tools.length >= 26, `Expected at least 26 tools, got ${tools.length}`);
 
   for (const tool of tools) {
     assert.match(tool.id, /^[a-z0-9-]+$/);
@@ -67,9 +71,8 @@ test('HTML escaping prevents injection in custom titles', () => {
   assert.ok(html.includes(`· ${SITE_NAME}"`));
 });
 
-test('GitHub Pages docs/index.html covers all 26 tools, parses cleanly, and ships synced Web Component', () => {
-  const root = path.resolve(new URL('..', import.meta.url).pathname.replace(/^\/([A-Z]:)/, '$1'));
-  const html = fs.readFileSync(path.join(root, 'docs', 'index.html'), 'utf8');
+test('GitHub Pages docs/index.html covers every tool, parses cleanly, and ships synced Web Component', () => {
+  const html = fs.readFileSync(path.join(ROOT, 'docs', 'index.html'), 'utf8');
   assert.ok(!html.includes('raw.githubusercontent.com'), 'Must serve module JS from Pages, not raw.githubusercontent.com');
 
   const scriptOpen = html.match(/<script>/g) || [];
@@ -82,13 +85,15 @@ test('GitHub Pages docs/index.html covers all 26 tools, parses cleanly, and ship
   for (const tool of getTools()) {
     assert.ok(html.includes(`id: '${tool.id}'`), `Missing ${tool.id} in docs/index.html`);
   }
-  const srcWc = fs.readFileSync(path.join(root, 'src', 'solvemis-embed.js'), 'utf8');
-  const docsWc = fs.readFileSync(path.join(root, 'docs', 'solvemis-embed.js'), 'utf8');
+  const srcWc = fs.readFileSync(path.join(ROOT, 'src', 'solvemis-embed.js'), 'utf8');
+  const docsWc = fs.readFileSync(path.join(ROOT, 'docs', 'solvemis-embed.js'), 'utf8');
   assert.equal(docsWc, srcWc, 'docs/solvemis-embed.js must match src/solvemis-embed.js');
+  for (const tool of getTools()) {
+    assert.ok(srcWc.includes(tool.id), `Missing ${tool.id} in solvemis-embed.js`);
+  }
 });
 
 test('repository contains zero internal legacy brand strings', () => {
-  const root = path.resolve(new URL('..', import.meta.url).pathname.replace(/^\/([A-Z]:)/, '$1'));
   const files = [];
   function walk(dir) {
     for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -98,7 +103,7 @@ test('repository contains zero internal legacy brand strings', () => {
       else files.push(full);
     }
   }
-  walk(root);
+  walk(ROOT);
 
   const forbidden = ['micro' + 'calc'];
   for (const file of files) {

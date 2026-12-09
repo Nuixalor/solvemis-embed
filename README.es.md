@@ -1,6 +1,6 @@
 # Solvemis Embed — Calculadoras gratuitas y sin anuncios para insertar en tu web
 
-> Inserta **26 calculadoras web estáticas** (finanzas, cine en casa, salud y veterinaria, matemáticas, negocio, redes y utilidades) en cualquier blog, aula virtual, documentación o web — **gratis, sin anuncios, sin cookies, sin clave de API y sin rastreo**.
+> Inserta **27 calculadoras web estáticas** (finanzas, cine en casa, salud y veterinaria, matemáticas, negocio, redes y utilidades) en cualquier blog, aula virtual, documentación o web — **gratis, sin anuncios, sin cookies, sin clave de API y sin rastreo**.
 
 [English](README.md) · [Español](README.es.md) · **[Generador interactivo en vivo](https://nuixalor.github.io/solvemis-embed/?lang=es)** · [solvemis.com](https://solvemis.com/es-es/)
 
@@ -94,7 +94,8 @@ Pega este código en un bloque **HTML personalizado** de WordPress o en tu plant
 
 ---
 
-## Catálogo completo (26 calculadoras insertables en español)
+<!-- BEGIN_CATALOG (auto-synced from Solvemis) -->
+## Catálogo completo (27 calculadoras insertables en español)
 
 Formato estable de la URL del `<iframe>` (el `id` nunca cambia):
 
@@ -104,33 +105,34 @@ https://solvemis.com/es-es/embed/{id}/
 
 | ID | Calculadora | Alto (px) | Página en Solvemis |
 |---|---|---:|---|
+| `tv-distance` | Calculadora de tamaño ideal de televisor | `1200` | https://solvemis.com/es-es/calculadora-distancia-televisor/ |
+| `projector-distance` | Calculadora de distancia y pantalla de proyector | `1200` | https://solvemis.com/es-es/calculadora-distancia-proyector/ |
 | `mortgage` | Calculadora de hipoteca | `1200` | https://solvemis.com/es-es/calculadora-hipoteca/ |
-| `affordability` | ¿Qué casa me puedo permitir? | `1200` | https://solvemis.com/es-es/que-casa-me-puedo-permitir/ |
+| `net-salary-es` | Calculadora de sueldo neto | `1100` | https://solvemis.com/es-es/sueldo-neto-espana/ |
 | `loan` | Calculadora de préstamos | `1200` | https://solvemis.com/es-es/calculadora-prestamos/ |
 | `compound-interest` | Calculadora de interés compuesto | `1200` | https://solvemis.com/es-es/calculadora-interes-compuesto/ |
-| `fire` | Calculadora de libertad financiera (FIRE) | `1200` | https://solvemis.com/es-es/calculadora-libertad-financiera/ |
+| `fire` | Calculadora de libertad financiera | `1200` | https://solvemis.com/es-es/calculadora-libertad-financiera/ |
+| `affordability` | ¿Qué casa me puedo permitir? | `1200` | https://solvemis.com/es-es/que-casa-me-puedo-permitir/ |
 | `budget-503020` | Regla 50/30/20 | `1200` | https://solvemis.com/es-es/regla-50-30-20/ |
 | `bills-account` | Calculadora de gastos anuales | `1200` | https://solvemis.com/es-es/calculadora-gastos-anuales/ |
-| `net-salary-es` | Calculadora de sueldo neto (España) | `1100` | https://solvemis.com/es-es/sueldo-neto-espana/ |
-| `projector-distance` | Calculadora de distancia y pantalla de proyector | `1200` | https://solvemis.com/es-es/calculadora-distancia-proyector/ |
-| `tv-distance` | Calculadora de tamaño ideal de televisor | `1200` | https://solvemis.com/es-es/calculadora-distancia-televisor/ |
-| `vet-dose` | Calculadora de dosis veterinaria (perros, gatos y otros animales) | `1200` | https://solvemis.com/es-es/calculadora-dosis-perros/ |
 | `bmi` | Calculadora de IMC | `580` | https://solvemis.com/es-es/calculadora-imc/ |
 | `pace` | Calculadora de ritmo de carrera | `960` | https://solvemis.com/es-es/calculadora-ritmo-carrera/ |
-| `onerm` | Calculadora de 1RM | `1200` | https://solvemis.com/es-es/calculadora-1rm/ |
+| `onerm` | Calculadora de 1RM (peso máximo en una repetición) | `1200` | https://solvemis.com/es-es/calculadora-1rm/ |
 | `heartrate` | Calculadora de zonas de frecuencia cardiaca | `1140` | https://solvemis.com/es-es/zonas-frecuencia-cardiaca/ |
+| `vet-dose` | Calculadora de dosis para perros, gatos y otros animales | `1200` | https://solvemis.com/es-es/calculadora-dosis-perros/ |
+| `pet-calories` | Calculadora de calorías y pienso para perros y gatos | `1200` | https://solvemis.com/es-es/calculadora-pienso-perros-gatos/ |
+| `percentage` | Calculadora de porcentajes | `720` | https://solvemis.com/es-es/calculadora-porcentajes/ |
 | `graphing-calculator` | Calculadora gráfica online | `1200` | https://solvemis.com/es-es/calculadora-grafica/ |
 | `grade` | Calculadora de nota final | `940` | https://solvemis.com/es-es/calculadora-nota-final/ |
-| `percentage` | Calculadora de porcentajes | `720` | https://solvemis.com/es-es/calculadora-porcentajes/ |
-| `break-even` | Calculadora del punto de equilibrio | `1200` | https://solvemis.com/es-es/calculadora-punto-de-equilibrio/ |
 | `timecard` | Calculadora de horas trabajadas | `1200` | https://solvemis.com/es-es/calculadora-horas-trabajadas/ |
-| `subnet` | Calculadora de subredes IP | `1040` | https://solvemis.com/es-es/calculadora-subredes/ |
+| `break-even` | Calculadora del punto de equilibrio | `1200` | https://solvemis.com/es-es/calculadora-punto-de-equilibrio/ |
 | `qr` | Generador de códigos QR | `920` | https://solvemis.com/es-es/generador-codigo-qr/ |
 | `password-generator` | Generador de contraseñas | `580` | https://solvemis.com/es-es/generador-de-contrasenas/ |
+| `subnet` | Calculadora de subredes IP | `1040` | https://solvemis.com/es-es/calculadora-subredes/ |
 | `trip-cost` | Calcular el coste de un viaje en coche | `1200` | https://solvemis.com/es-es/calcular-coste-viaje-coche/ |
 | `name-katakana` | Tu nombre en japonés | `760` | https://solvemis.com/es-es/mi-nombre-en-japones/ |
 | `name-hangul` | Tu nombre en coreano | `760` | https://solvemis.com/es-es/mi-nombre-en-coreano/ |
-
+<!-- END_CATALOG -->
 ---
 
 ## Componentes y ejemplos listos para copiar

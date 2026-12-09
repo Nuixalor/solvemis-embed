@@ -2,8 +2,8 @@
   "site": "https://solvemis.com",
   "siteName": "Solvemis",
   "embedUrlTemplate": "https://solvemis.com/{locale}/embed/{id}/",
-  "totalTools": 29,
-  "embeddableCount": 26,
+  "totalTools": 30,
+  "embeddableCount": 27,
   "liveLocalesCount": 59,
   "tools": [
     {
@@ -68,22 +68,25 @@
         "en-nz",
         "mi-nz",
         "en-ca",
+        "fr-ca",
         "en-sg",
         "zh-sg",
         "ms-sg",
-        "ta-sg",
-        "fr-ca"
+        "ta-sg"
       ],
       "titles": {
         "en-us": "BMI Calculator",
+        "en-es": "BMI Calculator",
         "es-es": "Calculadora de IMC"
       },
       "pages": {
         "en-us": "https://solvemis.com/en-us/bmi-calculator/",
+        "en-es": "https://solvemis.com/en-es/bmi-calculator/",
         "es-es": "https://solvemis.com/es-es/calculadora-imc/"
       },
       "embeds": {
         "en-us": "https://solvemis.com/en-us/embed/bmi/",
+        "en-es": "https://solvemis.com/en-es/embed/bmi/",
         "es-es": "https://solvemis.com/es-es/embed/bmi/"
       }
     },
@@ -104,8 +107,8 @@
         "pt-br",
         "pl-pl",
         "ja-jp",
-        "sv-se",
         "ko-kr",
+        "sv-se",
         "da-dk",
         "nb-no",
         "fi-fi",
@@ -149,22 +152,25 @@
         "en-nz",
         "mi-nz",
         "en-ca",
+        "fr-ca",
         "en-sg",
         "zh-sg",
         "ms-sg",
-        "ta-sg",
-        "fr-ca"
+        "ta-sg"
       ],
       "titles": {
         "en-us": "Percentage Calculator",
+        "en-es": "Percentage Calculator",
         "es-es": "Calculadora de porcentajes"
       },
       "pages": {
         "en-us": "https://solvemis.com/en-us/percentage-calculator/",
+        "en-es": "https://solvemis.com/en-es/percentage-calculator/",
         "es-es": "https://solvemis.com/es-es/calculadora-porcentajes/"
       },
       "embeds": {
         "en-us": "https://solvemis.com/en-us/embed/percentage/",
+        "en-es": "https://solvemis.com/en-es/embed/percentage/",
         "es-es": "https://solvemis.com/es-es/embed/percentage/"
       }
     },
@@ -230,22 +236,25 @@
         "en-nz",
         "mi-nz",
         "en-ca",
+        "fr-ca",
         "en-sg",
         "zh-sg",
         "ms-sg",
-        "ta-sg",
-        "fr-ca"
+        "ta-sg"
       ],
       "titles": {
         "en-us": "Compound Interest Calculator",
+        "en-es": "Compound Interest Calculator",
         "es-es": "Calculadora de interés compuesto"
       },
       "pages": {
         "en-us": "https://solvemis.com/en-us/compound-interest-calculator/",
+        "en-es": "https://solvemis.com/en-es/compound-interest-calculator/",
         "es-es": "https://solvemis.com/es-es/calculadora-interes-compuesto/"
       },
       "embeds": {
         "en-us": "https://solvemis.com/en-us/embed/compound-interest/",
+        "en-es": "https://solvemis.com/en-es/embed/compound-interest/",
         "es-es": "https://solvemis.com/es-es/embed/compound-interest/"
       }
     },
@@ -311,22 +320,25 @@
         "en-nz",
         "mi-nz",
         "en-ca",
+        "fr-ca",
         "en-sg",
         "zh-sg",
         "ms-sg",
-        "ta-sg",
-        "fr-ca"
+        "ta-sg"
       ],
       "titles": {
         "en-us": "Mortgage Calculator",
+        "en-es": "Mortgage Calculator Spain",
         "es-es": "Calculadora de hipoteca"
       },
       "pages": {
         "en-us": "https://solvemis.com/en-us/mortgage-calculator/",
+        "en-es": "https://solvemis.com/en-es/mortgage-calculator-spain/",
         "es-es": "https://solvemis.com/es-es/calculadora-hipoteca/"
       },
       "embeds": {
         "en-us": "https://solvemis.com/en-us/embed/mortgage/",
+        "en-es": "https://solvemis.com/en-es/embed/mortgage/",
         "es-es": "https://solvemis.com/es-es/embed/mortgage/"
       }
     },
@@ -392,22 +404,25 @@
         "en-nz",
         "mi-nz",
         "en-ca",
+        "fr-ca",
         "en-sg",
         "zh-sg",
         "ms-sg",
-        "ta-sg",
-        "fr-ca"
+        "ta-sg"
       ],
       "titles": {
         "en-us": "How Much House Can I Afford?",
+        "en-es": "How Much Can I Borrow in Spain?",
         "es-es": "¿Qué casa me puedo permitir?"
       },
       "pages": {
         "en-us": "https://solvemis.com/en-us/how-much-house-can-i-afford/",
+        "en-es": "https://solvemis.com/en-es/how-much-can-i-borrow-spain/",
         "es-es": "https://solvemis.com/es-es/que-casa-me-puedo-permitir/"
       },
       "embeds": {
         "en-us": "https://solvemis.com/en-us/embed/affordability/",
+        "en-es": "https://solvemis.com/en-es/embed/affordability/",
         "es-es": "https://solvemis.com/es-es/embed/affordability/"
       }
     },
@@ -473,22 +488,25 @@
         "en-nz",
         "mi-nz",
         "en-ca",
+        "fr-ca",
         "en-sg",
         "zh-sg",
         "ms-sg",
-        "ta-sg",
-        "fr-ca"
+        "ta-sg"
       ],
       "titles": {
         "en-us": "Break-Even Point Calculator",
+        "en-es": "Break-Even Point Calculator",
         "es-es": "Calculadora del punto de equilibrio"
       },
       "pages": {
         "en-us": "https://solvemis.com/en-us/break-even-calculator/",
+        "en-es": "https://solvemis.com/en-es/break-even-calculator/",
         "es-es": "https://solvemis.com/es-es/calculadora-punto-de-equilibrio/"
       },
       "embeds": {
         "en-us": "https://solvemis.com/en-us/embed/break-even/",
+        "en-es": "https://solvemis.com/en-es/embed/break-even/",
         "es-es": "https://solvemis.com/es-es/embed/break-even/"
       }
     },
@@ -500,20 +518,13 @@
       "defaultLocale": "en-us",
       "localesCount": 59,
       "locales": [
-        "es-es",
         "en-us",
+        "es-es",
         "de-de",
-        "de-ch",
         "fr-fr",
-        "fr-be",
-        "fr-ch",
-        "fr-ca",
         "it-it",
-        "it-ch",
         "nl-nl",
-        "nl-be",
         "pt-br",
-        "pt-pt",
         "pl-pl",
         "ja-jp",
         "ko-kr",
@@ -525,14 +536,8 @@
         "ca-es",
         "eu-es",
         "gl-es",
-        "cs-cz",
-        "ga-ie",
-        "cy-gb",
-        "mi-nz",
-        "zh-sg",
-        "ms-sg",
-        "ta-sg",
         "en-es",
+        "es-us",
         "en-de",
         "en-fr",
         "en-it",
@@ -546,30 +551,46 @@
         "en-no",
         "en-fi",
         "en-is",
+        "nl-be",
+        "fr-be",
         "en-be",
+        "de-ch",
+        "fr-ch",
+        "it-ch",
         "en-ch",
+        "pt-pt",
         "en-pt",
+        "cs-cz",
         "en-cz",
+        "es-mx",
         "en-mx",
         "en-gb",
+        "cy-gb",
         "en-ie",
+        "ga-ie",
         "en-au",
         "en-nz",
+        "mi-nz",
         "en-ca",
+        "fr-ca",
         "en-sg",
-        "es-us",
-        "es-mx"
+        "zh-sg",
+        "ms-sg",
+        "ta-sg"
       ],
       "titles": {
         "en-us": "Password Generator",
+        "en-es": "Password Generator",
         "es-es": "Generador de contraseñas"
       },
       "pages": {
         "en-us": "https://solvemis.com/en-us/password-generator/",
+        "en-es": "https://solvemis.com/en-es/password-generator/",
         "es-es": "https://solvemis.com/es-es/generador-de-contrasenas/"
       },
       "embeds": {
         "en-us": "https://solvemis.com/en-us/embed/password-generator/",
+        "en-es": "https://solvemis.com/en-es/embed/password-generator/",
         "es-es": "https://solvemis.com/es-es/embed/password-generator/"
       }
     },
@@ -581,8 +602,8 @@
       "defaultLocale": "en-us",
       "localesCount": 59,
       "locales": [
-        "es-es",
         "en-us",
+        "es-es",
         "de-de",
         "fr-fr",
         "it-it",
@@ -643,14 +664,17 @@
       ],
       "titles": {
         "en-us": "FIRE Calculator",
+        "en-es": "FIRE Calculator",
         "es-es": "Calculadora de libertad financiera"
       },
       "pages": {
         "en-us": "https://solvemis.com/en-us/fire-calculator/",
+        "en-es": "https://solvemis.com/en-es/fire-calculator/",
         "es-es": "https://solvemis.com/es-es/calculadora-libertad-financiera/"
       },
       "embeds": {
         "en-us": "https://solvemis.com/en-us/embed/fire/",
+        "en-es": "https://solvemis.com/en-es/embed/fire/",
         "es-es": "https://solvemis.com/es-es/embed/fire/"
       }
     },
@@ -662,8 +686,8 @@
       "defaultLocale": "en-us",
       "localesCount": 59,
       "locales": [
-        "es-es",
         "en-us",
+        "es-es",
         "de-de",
         "fr-fr",
         "it-it",
@@ -724,14 +748,17 @@
       ],
       "titles": {
         "en-us": "Loan Calculator",
+        "en-es": "Loan Calculator",
         "es-es": "Calculadora de préstamos"
       },
       "pages": {
         "en-us": "https://solvemis.com/en-us/loan-calculator/",
+        "en-es": "https://solvemis.com/en-es/loan-calculator/",
         "es-es": "https://solvemis.com/es-es/calculadora-prestamos/"
       },
       "embeds": {
         "en-us": "https://solvemis.com/en-us/embed/loan/",
+        "en-es": "https://solvemis.com/en-es/embed/loan/",
         "es-es": "https://solvemis.com/es-es/embed/loan/"
       }
     },
@@ -743,8 +770,8 @@
       "defaultLocale": "en-us",
       "localesCount": 59,
       "locales": [
-        "es-es",
         "en-us",
+        "es-es",
         "de-de",
         "fr-fr",
         "it-it",
@@ -805,14 +832,17 @@
       ],
       "titles": {
         "en-us": "QR Code Generator",
+        "en-es": "QR Code Generator",
         "es-es": "Generador de códigos QR"
       },
       "pages": {
         "en-us": "https://solvemis.com/en-us/qr-code-generator/",
+        "en-es": "https://solvemis.com/en-es/qr-code-generator/",
         "es-es": "https://solvemis.com/es-es/generador-codigo-qr/"
       },
       "embeds": {
         "en-us": "https://solvemis.com/en-us/embed/qr/",
+        "en-es": "https://solvemis.com/en-es/embed/qr/",
         "es-es": "https://solvemis.com/es-es/embed/qr/"
       }
     },
@@ -824,8 +854,8 @@
       "defaultLocale": "en-us",
       "localesCount": 59,
       "locales": [
-        "es-es",
         "en-us",
+        "es-es",
         "de-de",
         "fr-fr",
         "it-it",
@@ -886,14 +916,17 @@
       ],
       "titles": {
         "en-us": "Subnet Calculator",
+        "en-es": "Subnet Calculator",
         "es-es": "Calculadora de subredes IP"
       },
       "pages": {
         "en-us": "https://solvemis.com/en-us/subnet-calculator/",
+        "en-es": "https://solvemis.com/en-es/subnet-calculator/",
         "es-es": "https://solvemis.com/es-es/calculadora-subredes/"
       },
       "embeds": {
         "en-us": "https://solvemis.com/en-us/embed/subnet/",
+        "en-es": "https://solvemis.com/en-es/embed/subnet/",
         "es-es": "https://solvemis.com/es-es/embed/subnet/"
       }
     },
@@ -905,8 +938,8 @@
       "defaultLocale": "en-us",
       "localesCount": 59,
       "locales": [
-        "es-es",
         "en-us",
+        "es-es",
         "de-de",
         "fr-fr",
         "it-it",
@@ -967,14 +1000,17 @@
       ],
       "titles": {
         "en-us": "Time Card Calculator",
+        "en-es": "Time Card Calculator",
         "es-es": "Calculadora de horas trabajadas"
       },
       "pages": {
         "en-us": "https://solvemis.com/en-us/time-card-calculator/",
+        "en-es": "https://solvemis.com/en-es/time-card-calculator/",
         "es-es": "https://solvemis.com/es-es/calculadora-horas-trabajadas/"
       },
       "embeds": {
         "en-us": "https://solvemis.com/en-us/embed/timecard/",
+        "en-es": "https://solvemis.com/en-es/embed/timecard/",
         "es-es": "https://solvemis.com/es-es/embed/timecard/"
       }
     },
@@ -986,8 +1022,8 @@
       "defaultLocale": "en-us",
       "localesCount": 59,
       "locales": [
-        "es-es",
         "en-us",
+        "es-es",
         "de-de",
         "fr-fr",
         "it-it",
@@ -1048,14 +1084,17 @@
       ],
       "titles": {
         "en-us": "Running Pace Calculator",
+        "en-es": "Running Pace Calculator",
         "es-es": "Calculadora de ritmo de carrera"
       },
       "pages": {
         "en-us": "https://solvemis.com/en-us/running-pace-calculator/",
+        "en-es": "https://solvemis.com/en-es/running-pace-calculator/",
         "es-es": "https://solvemis.com/es-es/calculadora-ritmo-carrera/"
       },
       "embeds": {
         "en-us": "https://solvemis.com/en-us/embed/pace/",
+        "en-es": "https://solvemis.com/en-es/embed/pace/",
         "es-es": "https://solvemis.com/es-es/embed/pace/"
       }
     },
@@ -1067,8 +1106,8 @@
       "defaultLocale": "en-us",
       "localesCount": 59,
       "locales": [
-        "es-es",
         "en-us",
+        "es-es",
         "de-de",
         "fr-fr",
         "it-it",
@@ -1129,14 +1168,17 @@
       ],
       "titles": {
         "en-us": "One Rep Max Calculator (1RM)",
+        "en-es": "One Rep Max Calculator (1RM)",
         "es-es": "Calculadora de 1RM (peso máximo en una repetición)"
       },
       "pages": {
         "en-us": "https://solvemis.com/en-us/one-rep-max-calculator/",
+        "en-es": "https://solvemis.com/en-es/one-rep-max-calculator/",
         "es-es": "https://solvemis.com/es-es/calculadora-1rm/"
       },
       "embeds": {
         "en-us": "https://solvemis.com/en-us/embed/onerm/",
+        "en-es": "https://solvemis.com/en-es/embed/onerm/",
         "es-es": "https://solvemis.com/es-es/embed/onerm/"
       }
     },
@@ -1148,8 +1190,8 @@
       "defaultLocale": "en-us",
       "localesCount": 59,
       "locales": [
-        "es-es",
         "en-us",
+        "es-es",
         "de-de",
         "fr-fr",
         "it-it",
@@ -1210,14 +1252,17 @@
       ],
       "titles": {
         "en-us": "Final Grade Calculator",
+        "en-es": "Final Grade Calculator",
         "es-es": "Calculadora de nota final"
       },
       "pages": {
         "en-us": "https://solvemis.com/en-us/final-grade-calculator/",
+        "en-es": "https://solvemis.com/en-es/final-grade-calculator/",
         "es-es": "https://solvemis.com/es-es/calculadora-nota-final/"
       },
       "embeds": {
         "en-us": "https://solvemis.com/en-us/embed/grade/",
+        "en-es": "https://solvemis.com/en-es/embed/grade/",
         "es-es": "https://solvemis.com/es-es/embed/grade/"
       }
     },
@@ -1229,8 +1274,8 @@
       "defaultLocale": "en-us",
       "localesCount": 59,
       "locales": [
-        "es-es",
         "en-us",
+        "es-es",
         "de-de",
         "fr-fr",
         "it-it",
@@ -1291,14 +1336,17 @@
       ],
       "titles": {
         "en-us": "Heart Rate Zone Calculator",
+        "en-es": "Heart Rate Zone Calculator",
         "es-es": "Calculadora de zonas de frecuencia cardiaca"
       },
       "pages": {
         "en-us": "https://solvemis.com/en-us/heart-rate-zone-calculator/",
+        "en-es": "https://solvemis.com/en-es/heart-rate-zone-calculator/",
         "es-es": "https://solvemis.com/es-es/zonas-frecuencia-cardiaca/"
       },
       "embeds": {
         "en-us": "https://solvemis.com/en-us/embed/heartrate/",
+        "en-es": "https://solvemis.com/en-es/embed/heartrate/",
         "es-es": "https://solvemis.com/es-es/embed/heartrate/"
       }
     },
@@ -1310,28 +1358,31 @@
       "defaultLocale": "en-us",
       "localesCount": 11,
       "locales": [
+        "en-us",
         "es-es",
         "ca-es",
         "eu-es",
         "gl-es",
         "en-es",
-        "es-mx",
         "es-us",
-        "en-us",
+        "es-mx",
         "en-gb",
         "en-au",
         "en-ca"
       ],
       "titles": {
         "en-us": "Your Name in Japanese",
+        "en-es": "Your Name in Japanese",
         "es-es": "Tu nombre en japonés"
       },
       "pages": {
         "en-us": "https://solvemis.com/en-us/my-name-in-japanese/",
+        "en-es": "https://solvemis.com/en-es/my-name-in-japanese/",
         "es-es": "https://solvemis.com/es-es/mi-nombre-en-japones/"
       },
       "embeds": {
         "en-us": "https://solvemis.com/en-us/embed/name-katakana/",
+        "en-es": "https://solvemis.com/en-es/embed/name-katakana/",
         "es-es": "https://solvemis.com/es-es/embed/name-katakana/"
       }
     },
@@ -1343,28 +1394,31 @@
       "defaultLocale": "en-us",
       "localesCount": 11,
       "locales": [
+        "en-us",
         "es-es",
         "ca-es",
         "eu-es",
         "gl-es",
         "en-es",
-        "es-mx",
         "es-us",
-        "en-us",
+        "es-mx",
         "en-gb",
         "en-au",
         "en-ca"
       ],
       "titles": {
         "en-us": "Your Name in Korean",
+        "en-es": "Your Name in Korean",
         "es-es": "Tu nombre en coreano"
       },
       "pages": {
         "en-us": "https://solvemis.com/en-us/my-name-in-korean/",
+        "en-es": "https://solvemis.com/en-es/my-name-in-korean/",
         "es-es": "https://solvemis.com/es-es/mi-nombre-en-coreano/"
       },
       "embeds": {
         "en-us": "https://solvemis.com/en-us/embed/name-hangul/",
+        "en-es": "https://solvemis.com/en-es/embed/name-hangul/",
         "es-es": "https://solvemis.com/es-es/embed/name-hangul/"
       }
     },
@@ -1376,41 +1430,26 @@
       "defaultLocale": "en-us",
       "localesCount": 59,
       "locales": [
+        "en-us",
         "es-es",
-        "ca-es",
-        "eu-es",
-        "gl-es",
-        "fr-ca",
-        "cy-gb",
-        "ga-ie",
-        "mi-nz",
-        "zh-sg",
-        "ms-sg",
-        "ta-sg",
         "de-de",
-        "de-ch",
-        "fr-ch",
-        "it-ch",
         "fr-fr",
-        "nl-be",
-        "fr-be",
         "it-it",
         "nl-nl",
-        "pt-pt",
         "pt-br",
         "pl-pl",
-        "cs-cz",
+        "ja-jp",
+        "ko-kr",
         "sv-se",
         "da-dk",
         "nb-no",
         "fi-fi",
         "is-is",
-        "ja-jp",
-        "ko-kr",
-        "es-mx",
-        "es-us",
-        "en-us",
+        "ca-es",
+        "eu-es",
+        "gl-es",
         "en-es",
+        "es-us",
         "en-de",
         "en-fr",
         "en-it",
@@ -1424,28 +1463,46 @@
         "en-no",
         "en-fi",
         "en-is",
+        "nl-be",
+        "fr-be",
         "en-be",
+        "de-ch",
+        "fr-ch",
+        "it-ch",
         "en-ch",
+        "pt-pt",
         "en-pt",
+        "cs-cz",
         "en-cz",
+        "es-mx",
         "en-mx",
         "en-gb",
+        "cy-gb",
         "en-ie",
+        "ga-ie",
         "en-au",
         "en-nz",
+        "mi-nz",
         "en-ca",
-        "en-sg"
+        "fr-ca",
+        "en-sg",
+        "zh-sg",
+        "ms-sg",
+        "ta-sg"
       ],
       "titles": {
         "en-us": "50/30/20 Budget Calculator",
+        "en-es": "50/30/20 Budget Calculator",
         "es-es": "Regla 50/30/20"
       },
       "pages": {
         "en-us": "https://solvemis.com/en-us/50-30-20-budget-calculator/",
+        "en-es": "https://solvemis.com/en-es/50-30-20-budget-calculator/",
         "es-es": "https://solvemis.com/es-es/regla-50-30-20/"
       },
       "embeds": {
         "en-us": "https://solvemis.com/en-us/embed/budget-503020/",
+        "en-es": "https://solvemis.com/en-es/embed/budget-503020/",
         "es-es": "https://solvemis.com/es-es/embed/budget-503020/"
       }
     },
@@ -1457,17 +1514,52 @@
       "defaultLocale": "en-us",
       "localesCount": 59,
       "locales": [
+        "en-us",
         "es-es",
+        "de-de",
+        "fr-fr",
+        "it-it",
+        "nl-nl",
+        "pt-br",
+        "pl-pl",
+        "ja-jp",
+        "ko-kr",
+        "sv-se",
+        "da-dk",
+        "nb-no",
+        "fi-fi",
+        "is-is",
         "ca-es",
         "eu-es",
         "gl-es",
         "en-es",
+        "es-us",
+        "en-de",
+        "en-fr",
+        "en-it",
+        "en-nl",
+        "en-br",
+        "en-pl",
+        "en-jp",
+        "en-kr",
+        "en-se",
+        "en-dk",
+        "en-no",
+        "en-fi",
+        "en-is",
+        "nl-be",
+        "fr-be",
+        "en-be",
+        "de-ch",
+        "fr-ch",
+        "it-ch",
+        "en-ch",
+        "pt-pt",
+        "en-pt",
+        "cs-cz",
+        "en-cz",
         "es-mx",
         "en-mx",
-        "es-us",
-        "en-us",
-        "en-ca",
-        "fr-ca",
         "en-gb",
         "cy-gb",
         "en-ie",
@@ -1475,58 +1567,26 @@
         "en-au",
         "en-nz",
         "mi-nz",
+        "en-ca",
+        "fr-ca",
         "en-sg",
         "zh-sg",
         "ms-sg",
-        "ta-sg",
-        "de-de",
-        "en-de",
-        "de-ch",
-        "fr-ch",
-        "it-ch",
-        "en-ch",
-        "fr-fr",
-        "en-fr",
-        "nl-be",
-        "fr-be",
-        "en-be",
-        "it-it",
-        "en-it",
-        "nl-nl",
-        "en-nl",
-        "pt-pt",
-        "en-pt",
-        "pt-br",
-        "en-br",
-        "pl-pl",
-        "en-pl",
-        "cs-cz",
-        "en-cz",
-        "sv-se",
-        "en-se",
-        "da-dk",
-        "en-dk",
-        "nb-no",
-        "en-no",
-        "fi-fi",
-        "en-fi",
-        "is-is",
-        "en-is",
-        "ja-jp",
-        "en-jp",
-        "ko-kr",
-        "en-kr"
+        "ta-sg"
       ],
       "titles": {
         "en-us": "Sinking Fund Calculator",
+        "en-es": "Sinking Fund Calculator",
         "es-es": "Calculadora de gastos anuales"
       },
       "pages": {
         "en-us": "https://solvemis.com/en-us/sinking-fund-calculator/",
+        "en-es": "https://solvemis.com/en-es/sinking-fund-calculator-spain/",
         "es-es": "https://solvemis.com/es-es/calculadora-gastos-anuales/"
       },
       "embeds": {
         "en-us": "https://solvemis.com/en-us/embed/bills-account/",
+        "en-es": "https://solvemis.com/en-es/embed/bills-account/",
         "es-es": "https://solvemis.com/es-es/embed/bills-account/"
       }
     },
@@ -1538,17 +1598,52 @@
       "defaultLocale": "en-us",
       "localesCount": 59,
       "locales": [
+        "en-us",
         "es-es",
+        "de-de",
+        "fr-fr",
+        "it-it",
+        "nl-nl",
+        "pt-br",
+        "pl-pl",
+        "ja-jp",
+        "ko-kr",
+        "sv-se",
+        "da-dk",
+        "nb-no",
+        "fi-fi",
+        "is-is",
         "ca-es",
         "eu-es",
         "gl-es",
         "en-es",
+        "es-us",
+        "en-de",
+        "en-fr",
+        "en-it",
+        "en-nl",
+        "en-br",
+        "en-pl",
+        "en-jp",
+        "en-kr",
+        "en-se",
+        "en-dk",
+        "en-no",
+        "en-fi",
+        "en-is",
+        "nl-be",
+        "fr-be",
+        "en-be",
+        "de-ch",
+        "fr-ch",
+        "it-ch",
+        "en-ch",
+        "pt-pt",
+        "en-pt",
+        "cs-cz",
+        "en-cz",
         "es-mx",
         "en-mx",
-        "es-us",
-        "en-us",
-        "en-ca",
-        "fr-ca",
         "en-gb",
         "cy-gb",
         "en-ie",
@@ -1556,58 +1651,26 @@
         "en-au",
         "en-nz",
         "mi-nz",
+        "en-ca",
+        "fr-ca",
         "en-sg",
         "zh-sg",
         "ms-sg",
-        "ta-sg",
-        "de-de",
-        "en-de",
-        "de-ch",
-        "fr-ch",
-        "it-ch",
-        "en-ch",
-        "fr-fr",
-        "en-fr",
-        "nl-be",
-        "fr-be",
-        "en-be",
-        "it-it",
-        "en-it",
-        "nl-nl",
-        "en-nl",
-        "pt-pt",
-        "en-pt",
-        "pt-br",
-        "en-br",
-        "pl-pl",
-        "en-pl",
-        "cs-cz",
-        "en-cz",
-        "sv-se",
-        "en-se",
-        "da-dk",
-        "en-dk",
-        "nb-no",
-        "en-no",
-        "fi-fi",
-        "en-fi",
-        "is-is",
-        "en-is",
-        "ja-jp",
-        "en-jp",
-        "ko-kr",
-        "en-kr"
+        "ta-sg"
       ],
       "titles": {
         "en-us": "Graphing Calculator",
+        "en-es": "Graphing Calculator",
         "es-es": "Calculadora gráfica online"
       },
       "pages": {
         "en-us": "https://solvemis.com/en-us/graphing-calculator/",
+        "en-es": "https://solvemis.com/en-es/graphing-calculator/",
         "es-es": "https://solvemis.com/es-es/calculadora-grafica/"
       },
       "embeds": {
         "en-us": "https://solvemis.com/en-us/embed/graphing-calculator/",
+        "en-es": "https://solvemis.com/en-es/embed/graphing-calculator/",
         "es-es": "https://solvemis.com/es-es/embed/graphing-calculator/"
       }
     },
@@ -1646,20 +1709,13 @@
       "defaultLocale": "en-us",
       "localesCount": 59,
       "locales": [
-        "es-es",
         "en-us",
+        "es-es",
         "de-de",
-        "de-ch",
         "fr-fr",
-        "fr-be",
-        "fr-ch",
-        "fr-ca",
         "it-it",
-        "it-ch",
         "nl-nl",
-        "nl-be",
         "pt-br",
-        "pt-pt",
         "pl-pl",
         "ja-jp",
         "ko-kr",
@@ -1671,14 +1727,8 @@
         "ca-es",
         "eu-es",
         "gl-es",
-        "cs-cz",
-        "ga-ie",
-        "cy-gb",
-        "mi-nz",
-        "zh-sg",
-        "ms-sg",
-        "ta-sg",
         "en-es",
+        "es-us",
         "en-de",
         "en-fr",
         "en-it",
@@ -1692,30 +1742,46 @@
         "en-no",
         "en-fi",
         "en-is",
+        "nl-be",
+        "fr-be",
         "en-be",
+        "de-ch",
+        "fr-ch",
+        "it-ch",
         "en-ch",
+        "pt-pt",
         "en-pt",
+        "cs-cz",
         "en-cz",
+        "es-mx",
         "en-mx",
         "en-gb",
+        "cy-gb",
         "en-ie",
+        "ga-ie",
         "en-au",
         "en-nz",
+        "mi-nz",
         "en-ca",
+        "fr-ca",
         "en-sg",
-        "es-us",
-        "es-mx"
+        "zh-sg",
+        "ms-sg",
+        "ta-sg"
       ],
       "titles": {
         "en-us": "Road Trip Cost Calculator",
+        "en-es": "Road Trip Cost Calculator",
         "es-es": "Calcular el coste de un viaje en coche"
       },
       "pages": {
         "en-us": "https://solvemis.com/en-us/road-trip-cost-calculator/",
+        "en-es": "https://solvemis.com/en-es/road-trip-cost-calculator/",
         "es-es": "https://solvemis.com/es-es/calcular-coste-viaje-coche/"
       },
       "embeds": {
         "en-us": "https://solvemis.com/en-us/embed/trip-cost/",
+        "en-es": "https://solvemis.com/en-es/embed/trip-cost/",
         "es-es": "https://solvemis.com/es-es/embed/trip-cost/"
       }
     },
@@ -1727,20 +1793,13 @@
       "defaultLocale": "en-us",
       "localesCount": 59,
       "locales": [
-        "es-es",
         "en-us",
+        "es-es",
         "de-de",
-        "de-ch",
         "fr-fr",
-        "fr-be",
-        "fr-ch",
-        "fr-ca",
         "it-it",
-        "it-ch",
         "nl-nl",
-        "nl-be",
         "pt-br",
-        "pt-pt",
         "pl-pl",
         "ja-jp",
         "ko-kr",
@@ -1752,14 +1811,8 @@
         "ca-es",
         "eu-es",
         "gl-es",
-        "cs-cz",
-        "ga-ie",
-        "cy-gb",
-        "mi-nz",
-        "zh-sg",
-        "ms-sg",
-        "ta-sg",
         "en-es",
+        "es-us",
         "en-de",
         "en-fr",
         "en-it",
@@ -1773,30 +1826,46 @@
         "en-no",
         "en-fi",
         "en-is",
+        "nl-be",
+        "fr-be",
         "en-be",
+        "de-ch",
+        "fr-ch",
+        "it-ch",
         "en-ch",
+        "pt-pt",
         "en-pt",
+        "cs-cz",
         "en-cz",
+        "es-mx",
         "en-mx",
         "en-gb",
+        "cy-gb",
         "en-ie",
+        "ga-ie",
         "en-au",
         "en-nz",
+        "mi-nz",
         "en-ca",
+        "fr-ca",
         "en-sg",
-        "es-us",
-        "es-mx"
+        "zh-sg",
+        "ms-sg",
+        "ta-sg"
       ],
       "titles": {
         "en-us": "Dog and Cat Dosage Calculator",
+        "en-es": "Dog and Cat Dosage Calculator",
         "es-es": "Calculadora de dosis para perros, gatos y otros animales"
       },
       "pages": {
         "en-us": "https://solvemis.com/en-us/dog-dosage-calculator/",
+        "en-es": "https://solvemis.com/en-es/dog-dosage-calculator/",
         "es-es": "https://solvemis.com/es-es/calculadora-dosis-perros/"
       },
       "embeds": {
         "en-us": "https://solvemis.com/en-us/embed/vet-dose/",
+        "en-es": "https://solvemis.com/en-es/embed/vet-dose/",
         "es-es": "https://solvemis.com/es-es/embed/vet-dose/"
       }
     },
@@ -1808,8 +1877,8 @@
       "defaultLocale": "en-us",
       "localesCount": 2,
       "locales": [
-        "es-es",
-        "en-us"
+        "en-us",
+        "es-es"
       ],
       "titles": {
         "en-us": "TV Size & Viewing Distance Calculator",
@@ -1832,8 +1901,8 @@
       "defaultLocale": "en-us",
       "localesCount": 2,
       "locales": [
-        "es-es",
-        "en-us"
+        "en-us",
+        "es-es"
       ],
       "titles": {
         "en-us": "Projector Throw Distance & Screen Size Calculator",
@@ -1846,6 +1915,30 @@
       "embeds": {
         "en-us": "https://solvemis.com/en-us/embed/projector-distance/",
         "es-es": "https://solvemis.com/es-es/embed/projector-distance/"
+      }
+    },
+    {
+      "id": "pet-calories",
+      "category": "health",
+      "scope": "global",
+      "height": 1200,
+      "defaultLocale": "en-us",
+      "localesCount": 2,
+      "locales": [
+        "en-us",
+        "es-es"
+      ],
+      "titles": {
+        "en-us": "Dog and Cat Calorie & Food Calculator",
+        "es-es": "Calculadora de calorías y pienso para perros y gatos"
+      },
+      "pages": {
+        "en-us": "https://solvemis.com/en-us/dog-cat-calorie-calculator/",
+        "es-es": "https://solvemis.com/es-es/calculadora-pienso-perros-gatos/"
+      },
+      "embeds": {
+        "en-us": "https://solvemis.com/en-us/embed/pet-calories/",
+        "es-es": "https://solvemis.com/es-es/embed/pet-calories/"
       }
     }
   ]

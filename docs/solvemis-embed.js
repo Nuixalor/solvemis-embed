@@ -18,8 +18,6 @@ const DEFAULT_HEIGHTS = {
   affordability: 1200,
   'break-even': 1200,
   'password-generator': 580,
-  'trip-cost': 1200,
-  'vet-dose': 1200,
   fire: 1200,
   loan: 1200,
   qr: 920,
@@ -35,8 +33,11 @@ const DEFAULT_HEIGHTS = {
   'bills-account': 1200,
   'graphing-calculator': 1200,
   'net-salary-es': 1100,
+  'trip-cost': 1200,
+  'vet-dose': 1200,
   'tv-distance': 1200,
   'projector-distance': 1200,
+  'pet-calories': 1200,
 };
 
 export class SolvemisCalculatorElement extends HTMLElement {

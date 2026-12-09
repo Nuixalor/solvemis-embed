@@ -84,6 +84,7 @@ test('GitHub Pages docs/index.html covers every tool, parses cleanly, and ships 
 
   for (const tool of getTools()) {
     assert.ok(html.includes(`id: '${tool.id}'`), `Missing ${tool.id} in docs/index.html`);
+    assert.ok(html.includes(`${tool.category}:`), `Missing category ${tool.category} label in docs/index.html`);
   }
   const srcWc = fs.readFileSync(path.join(ROOT, 'src', 'solvemis-embed.js'), 'utf8');
   const docsWc = fs.readFileSync(path.join(ROOT, 'docs', 'solvemis-embed.js'), 'utf8');

@@ -310,8 +310,9 @@
           footer: 'Embeds never load ads, cookies, or third-party trackers. MIT-licensed snippets on ',
           cats: {
             home: 'Home Theater & Room Setup',
+            pets: 'Pets & Veterinary',
             finance: 'Finance',
-            health: 'Health, Fitness & Veterinary',
+            health: 'Health & Fitness',
             math: 'Math & Education',
             business: 'Business & Work',
             internet: 'Developer, Networking & Security',
@@ -337,8 +338,9 @@
           footer: 'Las calculadoras insertables nunca cargan anuncios, cookies ni rastreadores de terceros. Código bajo licencia MIT en ',
           cats: {
             home: 'Cine en casa y salón',
+            pets: 'Mascotas y veterinaria',
             finance: 'Finanzas',
-            health: 'Salud, deporte y veterinaria',
+            health: 'Salud y deporte',
             math: 'Matemáticas y estudios',
             business: 'Negocio y trabajo',
             internet: 'Redes, desarrollo y seguridad',
@@ -352,6 +354,8 @@
       const TOOLS = [
         { id: 'tv-distance', cat: 'home', height: 1200, en: ['TV Size & Viewing Distance Calculator', 'tv-viewing-distance-calculator'], es: ['Calculadora de tamaño ideal de televisor', 'calculadora-distancia-televisor'], locales: ['en-us', 'es-es'] },
         { id: 'projector-distance', cat: 'home', height: 1200, en: ['Projector Throw Distance & Screen Size Calculator', 'projector-throw-distance-calculator'], es: ['Calculadora de distancia y pantalla de proyector', 'calculadora-distancia-proyector'], locales: ['en-us', 'es-es'] },
+        { id: 'vet-dose', cat: 'pets', height: 1200, en: ['Dog and Cat Dosage Calculator', 'dog-dosage-calculator'], es: ['Calculadora de dosis para perros, gatos y otros animales', 'calculadora-dosis-perros'] },
+        { id: 'pet-calories', cat: 'pets', height: 1200, en: ['Dog and Cat Calorie & Food Calculator', 'dog-cat-calorie-calculator'], es: ['Calculadora de calorías y pienso para perros y gatos', 'calculadora-pienso-perros-gatos'], locales: ['en-us', 'es-es'] },
         { id: 'mortgage', cat: 'finance', height: 1200, en: ['Mortgage Calculator', 'mortgage-calculator'], es: ['Calculadora de hipoteca', 'calculadora-hipoteca'] },
         { id: 'net-salary-es', cat: 'finance', height: 1100, en: ['Salary Calculator Spain', 'salary-calculator-spain', 'en-es'], es: ['Calculadora de sueldo neto', 'sueldo-neto-espana'], locales: ['es-es', 'ca-es', 'eu-es', 'gl-es', 'en-es'] },
         { id: 'loan', cat: 'finance', height: 1200, en: ['Loan Calculator', 'loan-calculator'], es: ['Calculadora de préstamos', 'calculadora-prestamos'] },
@@ -364,8 +368,6 @@
         { id: 'pace', cat: 'health', height: 960, en: ['Running Pace Calculator', 'running-pace-calculator'], es: ['Calculadora de ritmo de carrera', 'calculadora-ritmo-carrera'] },
         { id: 'onerm', cat: 'health', height: 1200, en: ['One Rep Max Calculator (1RM)', 'one-rep-max-calculator'], es: ['Calculadora de 1RM (peso máximo en una repetición)', 'calculadora-1rm'] },
         { id: 'heartrate', cat: 'health', height: 1140, en: ['Heart Rate Zone Calculator', 'heart-rate-zone-calculator'], es: ['Calculadora de zonas de frecuencia cardiaca', 'zonas-frecuencia-cardiaca'] },
-        { id: 'vet-dose', cat: 'health', height: 1200, en: ['Dog and Cat Dosage Calculator', 'dog-dosage-calculator'], es: ['Calculadora de dosis para perros, gatos y otros animales', 'calculadora-dosis-perros'] },
-        { id: 'pet-calories', cat: 'health', height: 1200, en: ['Dog and Cat Calorie & Food Calculator', 'dog-cat-calorie-calculator'], es: ['Calculadora de calorías y pienso para perros y gatos', 'calculadora-pienso-perros-gatos'], locales: ['en-us', 'es-es'] },
         { id: 'percentage', cat: 'math', height: 720, en: ['Percentage Calculator', 'percentage-calculator'], es: ['Calculadora de porcentajes', 'calculadora-porcentajes'] },
         { id: 'graphing-calculator', cat: 'math', height: 1200, en: ['Graphing Calculator', 'graphing-calculator'], es: ['Calculadora gráfica online', 'calculadora-grafica'] },
         { id: 'grade', cat: 'math', height: 940, en: ['Final Grade Calculator', 'final-grade-calculator'], es: ['Calculadora de nota final', 'calculadora-nota-final'] },
@@ -408,7 +410,7 @@
         const selected = keepValue || toolEl.value || (TOOLS.some((t) => t.id === paramTool) ? paramTool : TOOLS[0].id);
         const t = I18N[uiLang];
         toolEl.textContent = '';
-        const order = ['home', 'finance', 'health', 'math', 'business', 'internet', 'travel', 'conversion'];
+        const order = ['home', 'pets', 'finance', 'health', 'math', 'business', 'internet', 'travel', 'conversion'];
         for (const cat of order) {
           const group = document.createElement('optgroup');
           group.label = t.cats[cat];

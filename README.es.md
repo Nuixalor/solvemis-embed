@@ -107,6 +107,8 @@ https://solvemis.com/es-es/embed/{id}/
 |---|---|---:|---|
 | `tv-distance` | Calculadora de tamaño ideal de televisor | `1200` | https://solvemis.com/es-es/calculadora-distancia-televisor/ |
 | `projector-distance` | Calculadora de distancia y pantalla de proyector | `1200` | https://solvemis.com/es-es/calculadora-distancia-proyector/ |
+| `vet-dose` | Calculadora de dosis para perros, gatos y otros animales | `1200` | https://solvemis.com/es-es/calculadora-dosis-perros/ |
+| `pet-calories` | Calculadora de calorías y pienso para perros y gatos | `1200` | https://solvemis.com/es-es/calculadora-pienso-perros-gatos/ |
 | `mortgage` | Calculadora de hipoteca | `1200` | https://solvemis.com/es-es/calculadora-hipoteca/ |
 | `net-salary-es` | Calculadora de sueldo neto | `1100` | https://solvemis.com/es-es/sueldo-neto-espana/ |
 | `loan` | Calculadora de préstamos | `1200` | https://solvemis.com/es-es/calculadora-prestamos/ |
@@ -119,8 +121,6 @@ https://solvemis.com/es-es/embed/{id}/
 | `pace` | Calculadora de ritmo de carrera | `960` | https://solvemis.com/es-es/calculadora-ritmo-carrera/ |
 | `onerm` | Calculadora de 1RM (peso máximo en una repetición) | `1200` | https://solvemis.com/es-es/calculadora-1rm/ |
 | `heartrate` | Calculadora de zonas de frecuencia cardiaca | `1140` | https://solvemis.com/es-es/zonas-frecuencia-cardiaca/ |
-| `vet-dose` | Calculadora de dosis para perros, gatos y otros animales | `1200` | https://solvemis.com/es-es/calculadora-dosis-perros/ |
-| `pet-calories` | Calculadora de calorías y pienso para perros y gatos | `1200` | https://solvemis.com/es-es/calculadora-pienso-perros-gatos/ |
 | `percentage` | Calculadora de porcentajes | `720` | https://solvemis.com/es-es/calculadora-porcentajes/ |
 | `graphing-calculator` | Calculadora gráfica online | `1200` | https://solvemis.com/es-es/calculadora-grafica/ |
 | `grade` | Calculadora de nota final | `940` | https://solvemis.com/es-es/calculadora-nota-final/ |

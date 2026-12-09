@@ -1787,7 +1787,7 @@
     },
     {
       "id": "vet-dose",
-      "category": "health",
+      "category": "pets",
       "scope": "global",
       "height": 1200,
       "defaultLocale": "en-us",
@@ -1919,7 +1919,7 @@
     },
     {
       "id": "pet-calories",
-      "category": "health",
+      "category": "pets",
       "scope": "global",
       "height": 1200,
       "defaultLocale": "en-us",

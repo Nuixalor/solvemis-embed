@@ -67,7 +67,14 @@ https://solvemis.com/{locale}/embed/{tool-id}/
 | `tv-distance` | TV Size & Viewing Distance Calculator | `1200` | [Open](https://solvemis.com/en-us/tv-viewing-distance-calculator/) | [Abrir](https://solvemis.com/es-es/calculadora-distancia-televisor/) | 2 |
 | `projector-distance` | Projector Throw Distance & Screen Size Calculator | `1200` | [Open](https://solvemis.com/en-us/projector-throw-distance-calculator/) | [Abrir](https://solvemis.com/es-es/calculadora-distancia-proyector/) | 2 |
 
-### Health, Fitness & Veterinary (6)
+### Pets & Veterinary (2)
+
+| Tool ID | Calculator | Height | Live page (EN) | Live page (ES) | Locales |
+|---|---|---:|---|---|---:|
+| `vet-dose` | Dog and Cat Dosage Calculator | `1200` | [Open](https://solvemis.com/en-us/dog-dosage-calculator/) | [Abrir](https://solvemis.com/es-es/calculadora-dosis-perros/) | 59 |
+| `pet-calories` | Dog and Cat Calorie & Food Calculator | `1200` | [Open](https://solvemis.com/en-us/dog-cat-calorie-calculator/) | [Abrir](https://solvemis.com/es-es/calculadora-pienso-perros-gatos/) | 2 |
+
+### Health & Fitness (4)
 
 | Tool ID | Calculator | Height | Live page (EN) | Live page (ES) | Locales |
 |---|---|---:|---|---|---:|
@@ -75,8 +82,6 @@ https://solvemis.com/{locale}/embed/{tool-id}/
 | `pace` | Running Pace Calculator | `960` | [Open](https://solvemis.com/en-us/running-pace-calculator/) | [Abrir](https://solvemis.com/es-es/calculadora-ritmo-carrera/) | 59 |
 | `onerm` | One Rep Max Calculator (1RM) | `1200` | [Open](https://solvemis.com/en-us/one-rep-max-calculator/) | [Abrir](https://solvemis.com/es-es/calculadora-1rm/) | 59 |
 | `heartrate` | Heart Rate Zone Calculator | `1140` | [Open](https://solvemis.com/en-us/heart-rate-zone-calculator/) | [Abrir](https://solvemis.com/es-es/zonas-frecuencia-cardiaca/) | 59 |
-| `vet-dose` | Dog and Cat Dosage Calculator | `1200` | [Open](https://solvemis.com/en-us/dog-dosage-calculator/) | [Abrir](https://solvemis.com/es-es/calculadora-dosis-perros/) | 59 |
-| `pet-calories` | Dog and Cat Calorie & Food Calculator | `1200` | [Open](https://solvemis.com/en-us/dog-cat-calorie-calculator/) | [Abrir](https://solvemis.com/es-es/calculadora-pienso-perros-gatos/) | 2 |
 
 ### Math & Education (3)
 

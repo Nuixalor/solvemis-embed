@@ -41,6 +41,7 @@ const DEFAULT_HEIGHTS = {
   'dilution-mix': 1200,
   'couple-expenses': 1200,
   'pau-es': 1200,
+  'trip-budget': 1200,
 };
 
 const DEFAULT_LOCALES = {

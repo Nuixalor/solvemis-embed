@@ -2,8 +2,8 @@
   "site": "https://solvemis.com",
   "siteName": "Solvemis",
   "embedUrlTemplate": "https://solvemis.com/{locale}/embed/{id}/",
-  "totalTools": 33,
-  "embeddableCount": 30,
+  "totalTools": 34,
+  "embeddableCount": 31,
   "liveLocalesCount": 59,
   "tools": [
     {
@@ -2007,6 +2007,30 @@
       },
       "embeds": {
         "es-es": "https://solvemis.com/es-es/embed/pau-es/"
+      }
+    },
+    {
+      "id": "trip-budget",
+      "category": "travel",
+      "scope": "global",
+      "height": 1200,
+      "defaultLocale": "en-us",
+      "localesCount": 2,
+      "locales": [
+        "en-us",
+        "es-es"
+      ],
+      "titles": {
+        "en-us": "Trip Budget Calculator",
+        "es-es": "Calculadora de presupuesto de viaje"
+      },
+      "pages": {
+        "en-us": "https://solvemis.com/en-us/trip-budget-calculator/",
+        "es-es": "https://solvemis.com/es-es/calculadora-presupuesto-viaje/"
+      },
+      "embeds": {
+        "en-us": "https://solvemis.com/en-us/embed/trip-budget/",
+        "es-es": "https://solvemis.com/es-es/embed/trip-budget/"
       }
     }
   ]

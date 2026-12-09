@@ -1,6 +1,6 @@
 # Solvemis Embed — Free, Ad-Free Calculators for Any Website
 
-> Embed **30 fast, static web calculators** (finance, home theater, health & veterinary, math, business, networking & utilities) in any blog, course, docs site, or app — **free, no ads, no cookies, no API key, and zero tracking**.
+> Embed **31 fast, static web calculators** (finance, home theater, health & veterinary, math, business, networking & utilities) in any blog, course, docs site, or app — **free, no ads, no cookies, no API key, and zero tracking**.
 
 [English](README.md) · [Español](README.es.md) · **[Live Embed Builder](https://nuixalor.github.io/solvemis-embed/)** · [solvemis.com](https://solvemis.com/en-us/)
 
@@ -45,7 +45,7 @@ https://solvemis.com/{locale}/embed/{tool-id}/
 ---
 
 <!-- BEGIN_CATALOG (auto-synced from Solvemis) -->
-## Available calculators (30 embeddable)
+## Available calculators (31 embeddable)
 
 ### Finance (9)
 
@@ -109,11 +109,12 @@ https://solvemis.com/{locale}/embed/{tool-id}/
 | `password-generator` | Password Generator | `580` | [Open](https://solvemis.com/en-us/password-generator/) | [Abrir](https://solvemis.com/es-es/generador-de-contrasenas/) | 59 |
 | `subnet` | Subnet Calculator | `1040` | [Open](https://solvemis.com/en-us/subnet-calculator/) | [Abrir](https://solvemis.com/es-es/calculadora-subredes/) | 59 |
 
-### Travel & Script Conversion (3)
+### Travel & Script Conversion (4)
 
 | Tool ID | Calculator | Height | Live page (EN) | Live page (ES) | Locales |
 |---|---|---:|---|---|---:|
 | `trip-cost` | Road Trip Cost Calculator | `1200` | [Open](https://solvemis.com/en-us/road-trip-cost-calculator/) | [Abrir](https://solvemis.com/es-es/calcular-coste-viaje-coche/) | 59 |
+| `trip-budget` | Trip Budget Calculator | `1200` | [Open](https://solvemis.com/en-us/trip-budget-calculator/) | [Abrir](https://solvemis.com/es-es/calculadora-presupuesto-viaje/) | 2 |
 | `name-katakana` | Your Name in Japanese | `760` | [Open](https://solvemis.com/en-us/my-name-in-japanese/) | [Abrir](https://solvemis.com/es-es/mi-nombre-en-japones/) | 11 |
 | `name-hangul` | Your Name in Korean | `760` | [Open](https://solvemis.com/en-us/my-name-in-korean/) | [Abrir](https://solvemis.com/es-es/mi-nombre-en-coreano/) | 11 |
 <!-- END_CATALOG -->
@@ -153,7 +154,7 @@ const html = buildEmbedHtml({
 
 ## Why 3 Solvemis tools are intentionally not embeddable
 
-Solvemis hosts 33 calculators in total, and **3 of them are intentionally excluded from `<iframe>` embedding**:
+Solvemis hosts 34 calculators in total, and **3 of them are intentionally excluded from `<iframe>` embedding**:
 
 1. **[Has My Password Been Leaked?](https://solvemis.com/en-us/password-leak-check/)** — Users should never be trained to type a real password into a third-party embedded iframe. It runs strictly top-level with its own strict CSP and k-anonymity check.
 2. **[What Is My IP](https://solvemis.com/en-us/what-is-my-ip/)** — Queries the edge worker directly per request.

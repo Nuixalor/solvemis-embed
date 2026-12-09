@@ -1,6 +1,6 @@
 # Solvemis Embed — Calculadoras gratuitas y sin anuncios para insertar en tu web
 
-> Inserta **30 calculadoras web estáticas** (finanzas, cine en casa, salud y veterinaria, matemáticas, negocio, redes y utilidades) en cualquier blog, aula virtual, documentación o web — **gratis, sin anuncios, sin cookies, sin clave de API y sin rastreo**.
+> Inserta **31 calculadoras web estáticas** (finanzas, cine en casa, salud y veterinaria, matemáticas, negocio, redes y utilidades) en cualquier blog, aula virtual, documentación o web — **gratis, sin anuncios, sin cookies, sin clave de API y sin rastreo**.
 
 [English](README.md) · [Español](README.es.md) · **[Generador interactivo en vivo](https://nuixalor.github.io/solvemis-embed/?lang=es)** · [solvemis.com](https://solvemis.com/es-es/)
 
@@ -95,7 +95,7 @@ Pega este código en un bloque **HTML personalizado** de WordPress o en tu plant
 ---
 
 <!-- BEGIN_CATALOG (auto-synced from Solvemis) -->
-## Catálogo completo (30 calculadoras insertables en español)
+## Catálogo completo (31 calculadoras insertables en español)
 
 Formato estable de la URL del `<iframe>` (el `id` nunca cambia):
 
@@ -133,6 +133,7 @@ https://solvemis.com/es-es/embed/{id}/
 | `password-generator` | Generador de contraseñas | `580` | https://solvemis.com/es-es/generador-de-contrasenas/ |
 | `subnet` | Calculadora de subredes IP | `1040` | https://solvemis.com/es-es/calculadora-subredes/ |
 | `trip-cost` | Calcular el coste de un viaje en coche | `1200` | https://solvemis.com/es-es/calcular-coste-viaje-coche/ |
+| `trip-budget` | Calculadora de presupuesto de viaje | `1200` | https://solvemis.com/es-es/calculadora-presupuesto-viaje/ |
 | `name-katakana` | Tu nombre en japonés | `760` | https://solvemis.com/es-es/mi-nombre-en-japones/ |
 | `name-hangul` | Tu nombre en coreano | `760` | https://solvemis.com/es-es/mi-nombre-en-coreano/ |
 <!-- END_CATALOG -->

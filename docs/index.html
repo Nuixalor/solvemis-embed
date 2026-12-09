@@ -6,7 +6,7 @@
     <title>Solvemis Embed Builder — Free Ad-Free Calculators</title>
     <meta
       name="description"
-      content="Configure, preview live, and copy free ad-free embed snippets for 27 Solvemis calculators in HTML, WordPress, React, Astro, or Web Components."
+      content="Configure, preview live, and copy free ad-free embed snippets for 30 Solvemis calculators in HTML, WordPress, React, Astro, or Web Components."
     />
     <style>
       :root {
@@ -220,7 +220,7 @@
       <div class="topbar">
         <a class="brand" href="https://solvemis.com/en-us/" id="brandLink">
           <span>Solvemis Embed</span>
-          <span class="pill" id="badgeText">27 free calculators</span>
+          <span class="pill" id="badgeText">30 free calculators</span>
         </a>
         <div class="nav-right">
           <a href="https://github.com/Nuixalor/solvemis-embed" target="_blank" rel="noopener">GitHub</a>
@@ -294,9 +294,9 @@
       const I18N = {
         en: {
           docTitle: 'Solvemis Embed Builder — Free Ad-Free Calculators',
-          badge: '27 free calculators',
+          badge: '30 free calculators',
           title: 'Solvemis Embed Builder',
-          lead: 'Pick any of the 27 free, ad-free, zero-tracking calculators from Solvemis, test it live below, and copy the embed code for HTML, WordPress, React, Astro, or Web Components.',
+          lead: 'Pick any of the 30 free, ad-free, zero-tracking calculators from Solvemis, test it live below, and copy the embed code for HTML, WordPress, React, Astro, or Web Components.',
           lblTool: 'Calculator',
           lblLocale: 'Locale / Language',
           lblWidth: 'Max width (px)',
@@ -322,9 +322,9 @@
         },
         es: {
           docTitle: 'Generador de embeds de Solvemis — Calculadoras gratis sin anuncios',
-          badge: '27 calculadoras gratis',
+          badge: '30 calculadoras gratis',
           title: 'Generador de embeds de Solvemis',
-          lead: 'Elige cualquiera de las 27 calculadoras gratuitas, sin anuncios y sin rastreo de Solvemis, pruébala en directo y copia el código listo para HTML, WordPress, React, Astro o Web Component.',
+          lead: 'Elige cualquiera de las 30 calculadoras gratuitas, sin anuncios y sin rastreo de Solvemis, pruébala en directo y copia el código listo para HTML, WordPress, React, Astro o Web Component.',
           lblTool: 'Calculadora',
           lblLocale: 'Idioma / País',
           lblWidth: 'Ancho máximo (px)',
@@ -353,6 +353,7 @@
       // BEGIN_TOOLS (auto-synced from Solvemis)
       const TOOLS = [
         { id: 'tv-distance', cat: 'home', height: 1200, en: ['TV Size & Viewing Distance Calculator', 'tv-viewing-distance-calculator'], es: ['Calculadora de tamaño ideal de televisor', 'calculadora-distancia-televisor'], locales: ['en-us', 'es-es'] },
+        { id: 'dilution-mix', cat: 'home', height: 1200, en: ['Dilution Ratio & 2-Stroke Gas/Oil Mix Calculator', 'dilution-2-stroke-mix-calculator'], es: ['Calculadora de diluciones y mezcla 2T (gasolina y aceite)', 'calculadora-diluciones-mezcla-2t'], locales: ['en-us', 'es-es'] },
         { id: 'projector-distance', cat: 'home', height: 1200, en: ['Projector Throw Distance & Screen Size Calculator', 'projector-throw-distance-calculator'], es: ['Calculadora de distancia y pantalla de proyector', 'calculadora-distancia-proyector'], locales: ['en-us', 'es-es'] },
         { id: 'vet-dose', cat: 'pets', height: 1200, en: ['Dog and Cat Dosage Calculator', 'dog-dosage-calculator'], es: ['Calculadora de dosis para perros, gatos y otros animales', 'calculadora-dosis-perros'] },
         { id: 'pet-calories', cat: 'pets', height: 1200, en: ['Dog and Cat Calorie & Food Calculator', 'dog-cat-calorie-calculator'], es: ['Calculadora de calorías y pienso para perros y gatos', 'calculadora-pienso-perros-gatos'], locales: ['en-us', 'es-es'] },
@@ -363,6 +364,7 @@
         { id: 'fire', cat: 'finance', height: 1200, en: ['FIRE Calculator', 'fire-calculator'], es: ['Calculadora de libertad financiera', 'calculadora-libertad-financiera'] },
         { id: 'affordability', cat: 'finance', height: 1200, en: ['How Much House Can I Afford?', 'how-much-house-can-i-afford'], es: ['¿Qué casa me puedo permitir?', 'que-casa-me-puedo-permitir'] },
         { id: 'budget-503020', cat: 'finance', height: 1200, en: ['50/30/20 Budget Calculator', '50-30-20-budget-calculator'], es: ['Regla 50/30/20', 'regla-50-30-20'] },
+        { id: 'couple-expenses', cat: 'finance', height: 1200, en: ['Split Bills by Income Calculator', 'split-bills-by-income-calculator'], es: ['Calculadora de gastos en pareja', 'calculadora-gastos-en-pareja'], locales: ['en-us', 'es-es'] },
         { id: 'bills-account', cat: 'finance', height: 1200, en: ['Sinking Fund Calculator', 'sinking-fund-calculator'], es: ['Calculadora de gastos anuales', 'calculadora-gastos-anuales'] },
         { id: 'bmi', cat: 'health', height: 580, en: ['BMI Calculator', 'bmi-calculator'], es: ['Calculadora de IMC', 'calculadora-imc'] },
         { id: 'pace', cat: 'health', height: 960, en: ['Running Pace Calculator', 'running-pace-calculator'], es: ['Calculadora de ritmo de carrera', 'calculadora-ritmo-carrera'] },
@@ -371,6 +373,7 @@
         { id: 'percentage', cat: 'math', height: 720, en: ['Percentage Calculator', 'percentage-calculator'], es: ['Calculadora de porcentajes', 'calculadora-porcentajes'] },
         { id: 'graphing-calculator', cat: 'math', height: 1200, en: ['Graphing Calculator', 'graphing-calculator'], es: ['Calculadora gráfica online', 'calculadora-grafica'] },
         { id: 'grade', cat: 'math', height: 940, en: ['Final Grade Calculator', 'final-grade-calculator'], es: ['Calculadora de nota final', 'calculadora-nota-final'] },
+        { id: 'pau-es', cat: 'math', height: 1200, en: ['Calculadora de nota PAU', 'calculadora-nota-pau', 'es-es'], es: ['Calculadora de nota PAU', 'calculadora-nota-pau'], locales: ['es-es'] },
         { id: 'timecard', cat: 'business', height: 1200, en: ['Time Card Calculator', 'time-card-calculator'], es: ['Calculadora de horas trabajadas', 'calculadora-horas-trabajadas'] },
         { id: 'break-even', cat: 'business', height: 1200, en: ['Break-Even Point Calculator', 'break-even-calculator'], es: ['Calculadora del punto de equilibrio', 'calculadora-punto-de-equilibrio'] },
         { id: 'qr', cat: 'internet', height: 920, en: ['QR Code Generator', 'qr-code-generator'], es: ['Generador de códigos QR', 'generador-codigo-qr'] },

@@ -1,6 +1,6 @@
 # Solvemis Embed — Calculadoras gratuitas y sin anuncios para insertar en tu web
 
-> Inserta **27 calculadoras web estáticas** (finanzas, cine en casa, salud y veterinaria, matemáticas, negocio, redes y utilidades) en cualquier blog, aula virtual, documentación o web — **gratis, sin anuncios, sin cookies, sin clave de API y sin rastreo**.
+> Inserta **30 calculadoras web estáticas** (finanzas, cine en casa, salud y veterinaria, matemáticas, negocio, redes y utilidades) en cualquier blog, aula virtual, documentación o web — **gratis, sin anuncios, sin cookies, sin clave de API y sin rastreo**.
 
 [English](README.md) · [Español](README.es.md) · **[Generador interactivo en vivo](https://nuixalor.github.io/solvemis-embed/?lang=es)** · [solvemis.com](https://solvemis.com/es-es/)
 
@@ -95,7 +95,7 @@ Pega este código en un bloque **HTML personalizado** de WordPress o en tu plant
 ---
 
 <!-- BEGIN_CATALOG (auto-synced from Solvemis) -->
-## Catálogo completo (27 calculadoras insertables en español)
+## Catálogo completo (30 calculadoras insertables en español)
 
 Formato estable de la URL del `<iframe>` (el `id` nunca cambia):
 
@@ -106,6 +106,7 @@ https://solvemis.com/es-es/embed/{id}/
 | ID | Calculadora | Alto (px) | Página en Solvemis |
 |---|---|---:|---|
 | `tv-distance` | Calculadora de tamaño ideal de televisor | `1200` | https://solvemis.com/es-es/calculadora-distancia-televisor/ |
+| `dilution-mix` | Calculadora de diluciones y mezcla 2T (gasolina y aceite) | `1200` | https://solvemis.com/es-es/calculadora-diluciones-mezcla-2t/ |
 | `projector-distance` | Calculadora de distancia y pantalla de proyector | `1200` | https://solvemis.com/es-es/calculadora-distancia-proyector/ |
 | `vet-dose` | Calculadora de dosis para perros, gatos y otros animales | `1200` | https://solvemis.com/es-es/calculadora-dosis-perros/ |
 | `pet-calories` | Calculadora de calorías y pienso para perros y gatos | `1200` | https://solvemis.com/es-es/calculadora-pienso-perros-gatos/ |
@@ -116,6 +117,7 @@ https://solvemis.com/es-es/embed/{id}/
 | `fire` | Calculadora de libertad financiera | `1200` | https://solvemis.com/es-es/calculadora-libertad-financiera/ |
 | `affordability` | ¿Qué casa me puedo permitir? | `1200` | https://solvemis.com/es-es/que-casa-me-puedo-permitir/ |
 | `budget-503020` | Regla 50/30/20 | `1200` | https://solvemis.com/es-es/regla-50-30-20/ |
+| `couple-expenses` | Calculadora de gastos en pareja | `1200` | https://solvemis.com/es-es/calculadora-gastos-en-pareja/ |
 | `bills-account` | Calculadora de gastos anuales | `1200` | https://solvemis.com/es-es/calculadora-gastos-anuales/ |
 | `bmi` | Calculadora de IMC | `580` | https://solvemis.com/es-es/calculadora-imc/ |
 | `pace` | Calculadora de ritmo de carrera | `960` | https://solvemis.com/es-es/calculadora-ritmo-carrera/ |
@@ -124,6 +126,7 @@ https://solvemis.com/es-es/embed/{id}/
 | `percentage` | Calculadora de porcentajes | `720` | https://solvemis.com/es-es/calculadora-porcentajes/ |
 | `graphing-calculator` | Calculadora gráfica online | `1200` | https://solvemis.com/es-es/calculadora-grafica/ |
 | `grade` | Calculadora de nota final | `940` | https://solvemis.com/es-es/calculadora-nota-final/ |
+| `pau-es` | Calculadora de nota PAU | `1200` | https://solvemis.com/es-es/calculadora-nota-pau/ |
 | `timecard` | Calculadora de horas trabajadas | `1200` | https://solvemis.com/es-es/calculadora-horas-trabajadas/ |
 | `break-even` | Calculadora del punto de equilibrio | `1200` | https://solvemis.com/es-es/calculadora-punto-de-equilibrio/ |
 | `qr` | Generador de códigos QR | `920` | https://solvemis.com/es-es/generador-codigo-qr/ |

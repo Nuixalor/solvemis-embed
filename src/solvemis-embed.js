@@ -38,6 +38,14 @@ const DEFAULT_HEIGHTS = {
   'tv-distance': 1200,
   'projector-distance': 1200,
   'pet-calories': 1200,
+  'dilution-mix': 1200,
+  'couple-expenses': 1200,
+  'pau-es': 1200,
+};
+
+const DEFAULT_LOCALES = {
+  'net-salary-es': 'es-es',
+  'pau-es': 'es-es',
 };
 
 export class SolvemisCalculatorElement extends HTMLElement {
@@ -60,7 +68,7 @@ export class SolvemisCalculatorElement extends HTMLElement {
       return;
     }
 
-    const fallbackLocale = tool === 'net-salary-es' ? 'es-es' : 'en-us';
+    const fallbackLocale = DEFAULT_LOCALES[tool] || 'en-us';
     const rawLocale = (this.getAttribute('locale') || fallbackLocale).trim().toLowerCase();
     const locale = LOCALE_RE.test(rawLocale) ? rawLocale : fallbackLocale;
 

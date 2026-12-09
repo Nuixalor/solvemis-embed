@@ -2,8 +2,8 @@
   "site": "https://solvemis.com",
   "siteName": "Solvemis",
   "embedUrlTemplate": "https://solvemis.com/{locale}/embed/{id}/",
-  "totalTools": 30,
-  "embeddableCount": 27,
+  "totalTools": 33,
+  "embeddableCount": 30,
   "liveLocalesCount": 59,
   "tools": [
     {
@@ -1939,6 +1939,74 @@
       "embeds": {
         "en-us": "https://solvemis.com/en-us/embed/pet-calories/",
         "es-es": "https://solvemis.com/es-es/embed/pet-calories/"
+      }
+    },
+    {
+      "id": "dilution-mix",
+      "category": "home",
+      "scope": "global",
+      "height": 1200,
+      "defaultLocale": "en-us",
+      "localesCount": 2,
+      "locales": [
+        "en-us",
+        "es-es"
+      ],
+      "titles": {
+        "en-us": "Dilution Ratio & 2-Stroke Gas/Oil Mix Calculator",
+        "es-es": "Calculadora de diluciones y mezcla 2T (gasolina y aceite)"
+      },
+      "pages": {
+        "en-us": "https://solvemis.com/en-us/dilution-2-stroke-mix-calculator/",
+        "es-es": "https://solvemis.com/es-es/calculadora-diluciones-mezcla-2t/"
+      },
+      "embeds": {
+        "en-us": "https://solvemis.com/en-us/embed/dilution-mix/",
+        "es-es": "https://solvemis.com/es-es/embed/dilution-mix/"
+      }
+    },
+    {
+      "id": "couple-expenses",
+      "category": "finance",
+      "scope": "global",
+      "height": 1200,
+      "defaultLocale": "en-us",
+      "localesCount": 2,
+      "locales": [
+        "en-us",
+        "es-es"
+      ],
+      "titles": {
+        "en-us": "Split Bills by Income Calculator",
+        "es-es": "Calculadora de gastos en pareja"
+      },
+      "pages": {
+        "en-us": "https://solvemis.com/en-us/split-bills-by-income-calculator/",
+        "es-es": "https://solvemis.com/es-es/calculadora-gastos-en-pareja/"
+      },
+      "embeds": {
+        "en-us": "https://solvemis.com/en-us/embed/couple-expenses/",
+        "es-es": "https://solvemis.com/es-es/embed/couple-expenses/"
+      }
+    },
+    {
+      "id": "pau-es",
+      "category": "math",
+      "scope": "regional",
+      "height": 1200,
+      "defaultLocale": "es-es",
+      "localesCount": 1,
+      "locales": [
+        "es-es"
+      ],
+      "titles": {
+        "es-es": "Calculadora de nota PAU"
+      },
+      "pages": {
+        "es-es": "https://solvemis.com/es-es/calculadora-nota-pau/"
+      },
+      "embeds": {
+        "es-es": "https://solvemis.com/es-es/embed/pau-es/"
       }
     }
   ]
